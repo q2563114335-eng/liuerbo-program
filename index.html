@@ -1,4 +1,5 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LiftBoard V5.1 · 训练记录</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgogIDx0aXRsZSBpZD0idGl0bGUiPuWKm+mHj+iuree7g+S7quihqOebmDwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNi41IiBmaWxsPSIjNTc0RkU1Ii8+CiAgPGcgZmlsbD0iI2ZmZiI+CiAgICA8cmVjdCB4PSI0IiB5PSI2IiB3aWR0aD0iMTMiIGhlaWdodD0iOC41IiByeD0iMS44Ii8+CiAgICA8cmVjdCB4PSIxOSIgeT0iNiIgd2lkdGg9IjkiIGhlaWdodD0iOC41IiByeD0iMS44Ii8+CiAgICA8cmVjdCB4PSI0IiB5PSIyMCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjIuNSIgcng9IjEiLz4KICAgIDxyZWN0IHg9IjYiIHk9IjE2LjUiIHdpZHRoPSI0LjUiIGhlaWdodD0iOS41IiByeD0iMS41Ii8+CiAgICA8cmVjdCB4PSIyMS41IiB5PSIxNi41IiB3aWR0aD0iNC41IiBoZWlnaHQ9IjkuNSIgcng9IjEuNSIvPgogIDwvZz4KPC9zdmc+Cg=="><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LiftBoard V5.3 · 训练记录</title><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgogIDx0aXRsZSBpZD0idGl0bGUiPuWKm+mHj+iuree7g+S7quihqOebmDwvdGl0bGU+CiAgPHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNi41IiBmaWxsPSIjNTc0RkU1Ii8+CiAgPGcgZmlsbD0iI2ZmZiI+CiAgICA8cmVjdCB4PSI0IiB5PSI2IiB3aWR0aD0iMTMiIGhlaWdodD0iOC41IiByeD0iMS44Ii8+CiAgICA8cmVjdCB4PSIxOSIgeT0iNiIgd2lkdGg9IjkiIGhlaWdodD0iOC41IiByeD0iMS44Ii8+CiAgICA8cmVjdCB4PSI0IiB5PSIyMCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjIuNSIgcng9IjEiLz4KICAgIDxyZWN0IHg9IjYiIHk9IjE2LjUiIHdpZHRoPSI0LjUiIGhlaWdodD0iOS41IiByeD0iMS41Ii8+CiAgICA8cmVjdCB4PSIyMS41IiB5PSIxNi41IiB3aWR0aD0iNC41IiBoZWlnaHQ9IjkuNSIgcng9IjEuNSIvPgogIDwvZz4KPC9zdmc+Cg=="><style>
+
 
 
 /*
@@ -135,6 +136,7 @@ small{font-weight:400}
 
 
 
+
 :root{color-scheme:light;--bg:#f6f7fb;--line:#e2e5ef;--accent:#554be1;--tint:#efeeff}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--text);font-size:13px;line-height:1.45}
@@ -227,109 +229,21 @@ textarea{display:block;resize:vertical;min-height:46px;margin-top:3px}
  .tools,nav,.local,#status{display:none}main{padding:0}.set,.exerciseTitle{break-inside:avoid}
  .card{break-inside:auto}.card+.card{break-before:page}
 }
-/* LiftBoard 5 */
-:is(#nav,#drawerNav,#dock) [data-view=weekly]{--glyph:#574fe5}
-.wk-open,.wk-open>div,.wk-head,.wk-summary,.wk-adjust,.wk-key,.wk-key span,.wk-picks button>span{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.wk-open,.wk-head,.wk-summary{justify-content:space-between}
-.wk-open{padding:12px 18px;margin:0 0 var(--space);background:linear-gradient(104deg,#efefff,#f7f9ff);border:1px solid #dedffb;border-radius:14px;font-size:14px}
-.wk-open svg,.wk-open b,.weekly .wk-diff{color:var(--accent)}
-.wk-open button{background:white;border:1px solid #dedffb;color:var(--accent);min-height:36px}
-.wk-open span,.wk-sub,.wk-filter{color:#505d75}
-.weekly,.weekly select,.weekly button,.weekly p{font-size:14px;line-height:1.55}
-.weekly .card{padding:clamp(14px,2vw,24px);margin:0 0 var(--space)}
-.wk-title{margin:0 0 18px}
-.weekly h2{margin:0;font-size:18px}
-.weekly h3{padding:10px 12px;margin:12px 0 0;background:#f5f7fb;border-radius:8px;font-size:14px;color:#3f506a}
-.weekly small{font-size:13px;color:#596982;line-height:1.6}
-.wk-switch{display:flex;padding:3px;border-radius:10px;background:#eff1f6;gap:2px}
-.wk-switch button,.weekly .wk-filter button{padding:6px 14px;min-height:34px;border:0;background:none;color:#515b75}
-.wk-switch button[aria-pressed=true],.wk-switch button:hover,.weekly .wk-filter button[aria-pressed=true]{background:white;color:var(--accent);box-shadow:0 1px 5px #2325631a}
-.wk-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
-.weekly .wk-picks button{display:grid;justify-content:start;gap:5px;text-align:left;min-height:104px;color:var(--text);background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px 18px}
-.weekly .wk-picks button[aria-pressed=true],.weekly .wk-picks button:hover{background:#f6f6ff;border-color:#857cfa}
-.wk-picks button>span{font-weight:650;gap:7px}
-.wk-picks button i{height:9px;width:9px;border-radius:50%}
-.wk-picks button strong{font-size:25px;line-height:1.2;letter-spacing:-.5px}
-.wk-picks small{font-weight:450;letter-spacing:0}
-.weekly select{max-width:100%;width:360px}
-.wk-key{gap:18px;margin:18px 0 0;color:#515d72}
-.wk-key span{gap:7px}
-.wk-key span:before{content:"";width:20px;border-top:3px solid #a1adbf}
-.wk-key span:nth-child(2):before{border-color:#098474}
-.wk-key span:last-child:before{border-top:3px dashed #5b50e9}
-.wk-scroll{overflow:auto;margin:0 0 10px}
-.wk-axis{padding:20px 4px 4px 56px}
-.wk-plot{height:200px;position:relative;isolation:isolate}
-.wk-plot svg,.wk-guide,.wk-zone,.wk-guide span{position:absolute}
-.wk-zone{background:#efefff;top:0;bottom:0}
-.wk-guide{width:100%;border-top:1px dashed #dce3f0}
-.wk-guide span{right:calc(100% + 10px);transform:translateY(-50%);white-space:nowrap;color:#566681;font-size:13px;overflow-wrap:normal}
-.wk-plot svg{overflow:visible;inset:0}
-.wk-values{display:flex;text-align:center}
-.wk-values>div{flex:1;display:grid;gap:2px;white-space:nowrap;padding:8px 0}
-.wk-values .wk-next{color:var(--accent);background:#efefff;border-radius:0 0 8px 8px}
-.wk-summary{background:#f4f5ff;padding:14px 16px;border-radius:12px;margin:14px 0}
-.wk-summary>div:first-child{flex:1 1 280px}
-.wk-summary b{font-size:16px}
-.wk-summary small,.wk-item small{display:block;margin-top:4px}
-.wk-item{display:grid;grid-template-columns:1.3fr 1fr minmax(175px,1fr) 1fr;gap:14px;align-items:center;padding:14px 10px;border-bottom:1px solid var(--line)}
-.wk-item>div:last-child{color:var(--label)}
-.wk-adjust{flex-wrap:nowrap;justify-content:center;gap:6px}
-.wk-adjust button{width:34px;min-height:34px;padding:0;font-size:18px}
-.wk-adjust strong{font-size:16px;white-space:nowrap;min-width:82px;text-align:center}
-.wk-risk{color:#a14415}
-.wk-history{border-top:1px solid var(--line);padding:12px 0}
-@media(max-width:950px){
- .wk-item{grid-template-columns:1fr 1fr}
- .wk-adjust{justify-content:flex-start}
- .wk-item>div:nth-child(2){text-align:right}
- .wk-item>div:last-child{text-align:right}
-}
-@media(max-width:650px){
- .wk-open{padding:12px;gap:8px}.wk-open>div{gap:6px}.wk-open button{width:100%}
- .wk-picks{gap:6px;margin:14px 0}
- .weekly .wk-picks button{padding:11px 6px;min-height:86px;gap:6px;align-content:start}
- .wk-picks button>span{gap:4px}.wk-picks button strong{font-size:19px}
- .wk-picks button>small,.wk-picks button strong small,.wk-picks button>span small{font-size:12px}
- .weekly .wk-title h1{font-size:22px}
- .wk-switch button{padding:6px 10px}
- .wk-key{gap:10px;font-size:12px}.wk-key span{gap:4px}.wk-key span:before{width:14px}
- .wk-item{padding:12px 0;grid-template-columns:1.2fr 1fr;gap:9px}
- .wk-adjust{gap:2px}.wk-adjust strong{font-size:14px;min-width:70px}
- .wk-summary button{min-height:40px}
- .wk-plot{height:172px}
- #tabs button[data-page]{white-space:nowrap;font-size:13px}
-}
-.wk-ttp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
-.wk-ttp>div{background:#fafbff;padding:16px;border:1px solid var(--line);border-radius:12px}
-.weekly .wk-ttp h3{background:none;padding:0;margin:10px 0 3px;font-size:17px}
-.wk-trace,.wk-locks,.wk-track{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}
-.wk-trace{overflow:auto;flex-wrap:nowrap;white-space:nowrap;font-size:13px;color:#586681}
-.wk-trace span{min-width:48px;flex:1;text-align:center;padding:7px 4px;background:white;border-radius:8px}
-.wk-trace .wk-best{background:#e8e7ff;color:#443ab9}
-.wk-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;font-size:14px}
-.wk-track span{background:#f4f6fb;border-radius:8px;padding:8px 0}
-.wk-locks button{background:white;min-height:36px;border:1px solid #dfe5ee;color:#414d68;padding:6px 10px}
-.wk-locks button[aria-pressed=true]{color:#5547ce;background:#efeeff;border-color:#998fee}
-.weekly .wk-item .wk-diff{font-weight:700}
-.weekly .wk-history{margin-top:12px}
-@media(max-width:840px){.wk-ttp{grid-template-columns:1fr}.wk-locks span{width:100%}.wk-locks button{padding:5px;font-size:12px;flex:1}.wk-track{font-size:12px;gap:3px;grid-template-columns:34px repeat(4,minmax(0,1fr))}}
-
-#smartDialog{padding:0;width:min(1060px,100%);height:94dvh;border:none;border-radius:16px;background:var(--bg);color:var(--text);max-width:100%;--signal:#574fe5;--space:14px;--S:#14ab96;--B:#574fe5;--D:#ef9845}
-#smartDialog::backdrop{background:#15193970}
-#smartDialog .wk-head select{flex:initial}
-#smartView{padding:12px}
-#smartDialog .wk-head h1{font-size:21px}
-#smartDialog .smart-top{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:6;background:white;padding:8px 14px;color:#5049b5;border-bottom:1px solid var(--line)}
-#smartDialog .wk-switch button{background:transparent}
-#smartDialog .wk-switch button[aria-pressed=true]{background:white}
-#smartDialog .weekly .wk-picks button{justify-items:start}
-#smartDialog .wk-title{margin-bottom:10px}
-#smartDialog .wk-head select{width:min(350px,100%);height:38px}
-#smartDialog .weekly .card{padding:14px}
-#openSmart{color:var(--accent);border-color:#bbb7ff}
-@media(max-width:640px){#smartDialog{border-radius:0;max-height:100%;height:100dvh}#smartView{padding:7px}#smartDialog .weekly .card{padding:10px}}
-@media print{#smartDialog{display:none}}
+#openCalc,.calcLink{color:var(--accent);border-color:#c8c5ff;background:#f6f5ff}
+#calculator{padding:0;width:min(540px,96vw);max-height:92dvh;border:0;border-radius:18px;color:var(--text);box-shadow:0 24px 80px #20234b38}
+#calculator::backdrop{background:#10183172}
+.calcBody{display:grid;gap:14px;padding:19px}
+.calcBody h2{font-size:18px}.calcBody input,.calcBody select{display:block;width:100%;min-height:42px;margin-top:5px;font-size:16px;color:var(--text)}
+.calcBody select{font-size:14px}.calcFields{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:9px}
+.calcValue{display:grid;gap:4px;padding:14px 16px;border-radius:13px;background:linear-gradient(115deg,#eeedff,#f3f7ff);color:#4135ae}
+.calcValue b{font-size:28px;font-variant-numeric:tabular-nums}
+.calcLine{padding:10px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.calcLine span{color:var(--accent);font-weight:650}
+.calcBody button{min-height:40px;font-size:14px}.calcBody button:disabled{opacity:.42;cursor:default}
+.calcFooter{display:flex;flex-wrap:wrap;gap:6px}.calcFooter .primary{flex:1}
+.calcBody small{line-height:1.6}.calcBody [hidden]{display:none}
+.calcTag{color:#4b42bf;font-weight:650}
+@media print{#calculator,.calcLink{display:none}}
 </style></head>
 <body><main>
 <header>
@@ -341,11 +255,25 @@ textarea{display:block;resize:vertical;min-height:46px;margin-top:3px}
 </header>
 <nav id="nav" aria-label="训练周与今天">
  <div class="tabs" id="tabs"></div>
- <div class="when"><span id="where" aria-live="polite"></span><button id="openSmart">智能周计划 · V5.1</button><div id="progress" class="progress"></div></div>
+ <div class="when"><span id="where" aria-live="polite"></span><button id="openCalc">重量计算器</button><div id="progress" class="progress"></div></div>
 </nav>
 <div id="content"></div></main>
-<dialog id="smartDialog" aria-label="智能周计划"><div class="smart-top"><b>LiftBoard V5.1 · 仅本机</b><button id="closeSmart">返回训练</button></div><div id="smartView"></div></dialog>
-<script id="plan" type="application/json">{"block":{"id":"block-b-tg-development-01","name":"Block B · T&G 230 Road / Development 01","start":"2026-12-15","status":"进行中","refs":{"S":167.5,"B":220,"D":175},"inc":2.5,"modules":[{"slot":"SQ-S","strategyId":"B-TG-SQ-S-BO","version":1,"title":"Block B · 竞赛深蹲 · Back-off 3×6","rows":[{"id":"B-TG-SQ-S-TOP-row","day":"D1","lift":"S","name":"竞赛深蹲 · Top Triple","sets":[1,1,1,1],"reps":["3","3","3","3"],"p":[76.1194,79.1045,80.597,74.6269],"r":["6","6–7","7","6"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-SQ-S-TOP","version":1,"title":"Block B · 竞赛深蹲 · Top Triple 1×3"}},"autoCap":[84,84,84,84]},{"id":"B-TG-SQ-S-BO-row","day":"D1","lift":"S","name":"竞赛深蹲 · Back-off","sets":[3,3,3,3],"reps":["6","6","6","6"],"p":[64.1791,65.6716,67.1642,67.1642],"r":["6","6–7","7","7"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5}]},"autoCap":[75,75,75,75]}],"topStrategyId":"B-TG-SQ-S-TOP","topVersion":1,"topTitle":"Block B · 竞赛深蹲 · Top Triple 1×3","splitTop32":true},{"slot":"BP-S","strategyId":"B-TG-BP-S-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 3×10","rows":[{"id":"B-TG-BP-S-TOP-row","day":"D1","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[84.0909,85.2273,86.3636,87.5],"r":["6–7","6–7","7","7"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-S-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[93,93,93,93]},{"id":"B-TG-BP-S-BO-row","day":"D1","lift":"B","name":"T&G 卧推 · Back-off","sets":[3,3,3,3],"reps":["10","10","10","10"],"p":[63.6364,64.7727,65.9091,67.0455],"r":["6–7","7","7–7.5","7.5–8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[67,67,67,67.05]}],"topStrategyId":"B-TG-BP-S-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"BP-V","strategyId":"B-TG-BP-V-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 4×7","rows":[{"id":"B-TG-BP-V-TOP-row","day":"D2","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[86.3636,87.5,88.6364,89.7727],"r":["6–7","6.5–7","7–7.5","7–7.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-V-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[93,93,93,93]},{"id":"B-TG-BP-V-BO-row","day":"D2","lift":"B","name":"T&G 卧推 · Back-off","sets":[4,4,4,4],"reps":["7","7","7","7"],"p":[68.1818,70.4545,71.5909,72.7273],"r":["7","7–7.5","7.5–8","8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[73,73,73,73]}],"topStrategyId":"B-TG-BP-V-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"ACC-P","strategyId":"ACC-P01","version":1,"title":"双杠一级辅助 / 3×6–8","rows":[{"id":"dip","day":"D2","lift":"A","name":"负重双杠臂屈伸","sets":[3,3,3,3],"reps":["6–8","7","6–8","6–8"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,75,null,null]}]},{"slot":"SQ-P","strategyId":"B-TG-SQ-P-BO","version":1,"title":"Block B · 竞赛深蹲 · Back-off 3×5","rows":[{"id":"B-TG-SQ-P-TOP-row","day":"D3","lift":"S","name":"竞赛深蹲 · Top Triple","sets":[1,1,1,1],"reps":["3","3","3","3"],"p":[82.0896,86.5672,89.5522,92.5373],"r":["7","7.5–8","8–8.5","9–9.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":9.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-SQ-P-TOP","version":1,"title":"Block B · 竞赛深蹲 · Top Triple 1×3"}},"autoCap":[84,84,84,84]},{"id":"B-TG-SQ-P-BO-row","day":"D3","lift":"S","name":"竞赛深蹲 · Back-off","sets":[3,4,2,3],"reps":["5","3","5","5"],"p":[70.1493,79.1045,74.6269,74.6269],"r":["6.5–7","7–7.5","7–7.5","7.5–8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[77,77,77,77]}],"topStrategyId":"B-TG-SQ-P-TOP","topVersion":1,"topTitle":"Block B · 竞赛深蹲 · Top Triple 1×3","splitTop32":true},{"slot":"BP-T","strategyId":"B-TG-BP-T-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 2×4","rows":[{"id":"B-TG-BP-T-TOP-row","day":"D3","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[65.9091,65.9091,67.0455,67.0455],"r":["≤6","≤6","≤6","≤6"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-T-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[67.5,67.5,67.5,67.5]},{"id":"B-TG-BP-T-BO-row","day":"D3","lift":"B","name":"T&G 卧推 · Back-off","sets":[2,2,2,2],"reps":["4","4","4","4"],"p":[60.2273,61.3636,62.5,62.5],"r":["≤6","≤6","≤6","≤6"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5}]},"autoCap":[67.5,67.5,67.5,67.5]}],"topStrategyId":"B-TG-BP-T-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"DL-P","strategyId":"B-TG-DL-P-BO","version":1,"title":"Block B · 竞赛硬拉 · Back-off 2×5","rows":[{"id":"B-TG-DL-P-TOP-row","day":"D3","lift":"D","name":"竞赛硬拉 · Top Triple","sets":[1,1,1,1],"reps":["3","3","3","3"],"p":[80,84.2857,87.1429,91.4286],"r":["7","7–7.5","8–8.5","9–9.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":9.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-DL-P-TOP","version":1,"title":"Block B · 竞赛硬拉 · Top Triple 1×3"}},"autoCap":[84,84,84,84]},{"id":"B-TG-DL-P-BO-row","day":"D3","lift":"D","name":"竞赛硬拉 · Back-off","sets":[2,2,2,2],"reps":["5","5","5","5"],"p":[65.7143,70,71.4286,71.4286],"r":["6.5–7","7","7–7.5","7.5–8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[77,77,77,77]}],"topStrategyId":"B-TG-DL-P-TOP","topVersion":1,"topTitle":"Block B · 竞赛硬拉 · Top Triple 1×3","splitTop32":true},{"slot":"BP-I","strategyId":"B-TG-BP-I-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 3×5","rows":[{"id":"B-TG-BP-I-TOP-row","day":"D4","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[89.7727,89.7727,94.3182,96.5909],"r":["7–7.5","≤7","8","8–8.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-I-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[93,93,94.32,96.6]},{"id":"B-TG-BP-I-BO-row","day":"D4","lift":"B","name":"T&G 卧推 · Back-off","sets":[3,3,3,3],"reps":["5","5","5","5"],"p":[75,76.1364,77.2727,78.4091],"r":["7","7–7.5","7.5–8","8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[77,77,77.28,78.41]}],"topStrategyId":"B-TG-BP-I-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"ACC-S","strategyId":"ACC-S01","version":1,"title":"固定器械 / 2×8–12 + 3×8–12 + 2×10–15","rows":[{"id":"press","day":"D4","lift":"A","name":"固定器械推胸","sets":[2,2,2,2],"reps":["8–12","8–12","8–12","8–12"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,null,null,null]},{"id":"row","day":"D4","lift":"A","name":"固定器械划船","sets":[3,3,3,3],"reps":["8–12","8–12","8–12","8–12"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,null,null,null]},{"id":"tri","day":"D4","lift":"A","name":"绳索三头下压","sets":[2,2,2,2],"reps":["10–15","10–15","10–15","10–15"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,null,null,null]}]}],"phases":{"S":["Development","Development","Intensification","Test"],"B":["Development","Development","Development","Development"],"D":["Development","Development","Intensification","Test"]},"logs":{},"days":{},"review":{},"note":"W2｜T&G 卧推触胸即推，不反弹。周二 187.5 kg 首次 ≤RPE 6.5、周四 192.5 kg 首次低于 RPE 7，动作稳定才同重重复一次。周六轻卧推 ≤RPE 6。周日先做 197.5 kg × 1，≤RPE 6.5 加到 202.5 kg，RPE 7 加到 200 kg，超过 7 停止重单。主单次目标 RPE 7.5–8。若准备组已达 RPE 8，回组酌情减重 2.5–5 kg。\nW2｜周六深蹲 145 kg × 3、回组 132.5 kg 做 4 组 × 3 次。硬拉 147.5 kg × 3、回组 122.5 kg 做 2 组 × 5 次。热身不佳时分别退回 142.5 kg 和 145 kg，硬拉逐次落地重置。\nW3–W4｜深蹲顶组 150 → 155 kg × 3，硬拉 152.5 → 160 kg × 3。分别按 W3 顶组 ≤RPE 8.5、技术稳定、W4 热身正常决定是否挑战。W4 保留回组量。周日卧推 W3 暂定 205–207.5 kg × 1，上限 RPE 8。仅当 207.5 kg ≤RPE 8、动作稳定、回组和恢复正常时，W4 尝试 212.5 kg × 1；否则维持或降重 2.5–5 kg。长期 T&G 目标 230 kg。疼痛或技术明显异常时停下相关动作。","origin":"独立手动编程 · ROAD TO 220KG.xlsx / Week 6–13：4×10、5×8、5×5与单次并行；历史记录不全标注T&G，不能认定所有历史组均为T&G。","reason":"W2｜T&G 卧推触胸即推，不反弹。周二 187.5 kg 首次 ≤RPE 6.5、周四 192.5 kg 首次低于 RPE 7，动作稳定才同重重复一次。周六轻卧推 ≤RPE 6。周日先做 197.5 kg × 1，≤RPE 6.5 加到 202.5 kg，RPE 7 加到 200 kg，超过 7 停止重单。主单次目标 RPE 7.5–8。若准备组已达 RPE 8，回组酌情减重 2.5–5 kg。\nW2｜周六深蹲 145 kg × 3、回组 132.5 kg 做 4 组 × 3 次。硬拉 147.5 kg × 3、回组 122.5 kg 做 2 组 × 5 次。热身不佳时分别退回 142.5 kg 和 145 kg，硬拉逐次落地重置。\nW3–W4｜深蹲顶组 150 → 155 kg × 3，硬拉 152.5 → 160 kg × 3。分别按 W3 顶组 ≤RPE 8.5、技术稳定、W4 热身正常决定是否挑战。W4 保留回组量。周日卧推 W3 暂定 205–207.5 kg × 1，上限 RPE 8。仅当 207.5 kg ≤RPE 8、动作稳定、回组和恢复正常时，W4 尝试 212.5 kg × 1；否则维持或降重 2.5–5 kg。长期 T&G 目标 230 kg。疼痛或技术明显异常时停下相关动作。","created":"2026-12-12T04:17:09.088Z","splitTop32":true,"programKey":"BLOCK-B-TG-01","benchStyle":"T&G","liftboardOwner":"7c183f64-0cc8-4f83-b7da-ae32f53c9c05","sessionCues":{"W2-B-TG-BP-S-TOP-row":{"text":"187.5 kg 首组 ≤RPE 6.5 且动作稳定，可同重再做 1 次。第二组上限 RPE 7。","option":[[6.5,187.5]]},"W2-B-TG-BP-V-TOP-row":{"text":"192.5 kg 首组低于 RPE 7 且动作稳定，可同重再做 1 次。达到 7 则结束重单。","option":[[6.5,192.5]]},"W2-B-TG-SQ-P-TOP-row":{"text":"热身不佳改为 142.5 kg × 3。"},"W2-B-TG-SQ-P-BO-row":{"text":"4 组 × 3 次。热身不佳退回 120 kg 做 3 组 × 5 次。"},"W2-B-TG-DL-P-TOP-row":{"text":"每次落地重置。热身不佳改为 145 kg × 3。"},"W2-B-TG-DL-P-BO-row":{"text":"热身不佳退回 120 kg 做 2 组 × 5 次。"},"W2-B-TG-BP-I-TOP-row":{"text":"准备单次 197.5 kg。≤RPE 6.5 再推 202.5 kg，RPE 7 再推 200 kg，主单次目标 RPE 7.5–8。超过 7 结束重单，达到 8 回组酌情减重。","option":[[6.5,202.5],[7,200]]},"W3-B-TG-BP-I-TOP-row":{"text":"视 W2 表现与当天状态选 205 或 207.5 kg，单次上限 RPE 8，不强行加重。"},"W4-B-TG-BP-I-TOP-row":{"text":"仅当 W3 的 207.5 kg ≤RPE 8、技术稳定、回组和恢复正常时尝试 212.5 kg。否则维持或降重 2.5–5 kg。"}},"previousPlan":"1my167n"},"planned":{"W1-B-TG-SQ-S-TOP-row":[127.5],"W1-B-TG-SQ-S-BO-row":[107.5,107.5,107.5],"W1-B-TG-BP-S-TOP-row":[185],"W1-B-TG-BP-S-BO-row":[140,140,140],"W1-B-TG-BP-V-TOP-row":[190],"W1-B-TG-BP-V-BO-row":[150,150,150,150],"W1-dip":[null,null,null],"W1-B-TG-SQ-P-TOP-row":[137.5],"W1-B-TG-SQ-P-BO-row":[117.5,117.5,117.5],"W1-B-TG-BP-T-TOP-row":[145],"W1-B-TG-BP-T-BO-row":[132.5,132.5],"W1-B-TG-DL-P-TOP-row":[140],"W1-B-TG-DL-P-BO-row":[115,115],"W1-B-TG-BP-I-TOP-row":[197.5],"W1-B-TG-BP-I-BO-row":[165,165,165],"W1-press":[null,null],"W1-row":[null,null,null],"W1-tri":[null,null],"W2-B-TG-SQ-S-TOP-row":[132.5],"W2-B-TG-SQ-S-BO-row":[110,110,110],"W2-B-TG-BP-S-TOP-row":[187.5],"W2-B-TG-BP-S-BO-row":[142.5,142.5,142.5],"W2-B-TG-BP-V-TOP-row":[192.5],"W2-B-TG-BP-V-BO-row":[155,155,155,155],"W2-dip":[75,75,75],"W2-B-TG-SQ-P-TOP-row":[145],"W2-B-TG-SQ-P-BO-row":[132.5,132.5,132.5,132.5],"W2-B-TG-BP-T-TOP-row":[145],"W2-B-TG-BP-T-BO-row":[135,135],"W2-B-TG-DL-P-TOP-row":[147.5],"W2-B-TG-DL-P-BO-row":[122.5,122.5],"W2-B-TG-BP-I-TOP-row":[197.5],"W2-B-TG-BP-I-BO-row":[167.5,167.5,167.5],"W2-press":[null,null],"W2-row":[null,null,null],"W2-tri":[null,null],"W3-B-TG-SQ-S-TOP-row":[135],"W3-B-TG-SQ-S-BO-row":[112.5,112.5,112.5],"W3-B-TG-BP-S-TOP-row":[190],"W3-B-TG-BP-S-BO-row":[145,145,145],"W3-B-TG-BP-V-TOP-row":[195],"W3-B-TG-BP-V-BO-row":[157.5,157.5,157.5,157.5],"W3-dip":[null,null,null],"W3-B-TG-SQ-P-TOP-row":[150],"W3-B-TG-SQ-P-BO-row":[125,125],"W3-B-TG-BP-T-TOP-row":[147.5],"W3-B-TG-BP-T-BO-row":[137.5,137.5],"W3-B-TG-DL-P-TOP-row":[152.5],"W3-B-TG-DL-P-BO-row":[125,125],"W3-B-TG-BP-I-TOP-row":[207.5],"W3-B-TG-BP-I-BO-row":[170,170,170],"W3-press":[null,null],"W3-row":[null,null,null],"W3-tri":[null,null],"W4-B-TG-SQ-S-TOP-row":[125],"W4-B-TG-SQ-S-BO-row":[112.5,112.5,112.5],"W4-B-TG-BP-S-TOP-row":[192.5],"W4-B-TG-BP-S-BO-row":[147.5,147.5,147.5],"W4-B-TG-BP-V-TOP-row":[197.5],"W4-B-TG-BP-V-BO-row":[160,160,160,160],"W4-dip":[null,null,null],"W4-B-TG-SQ-P-TOP-row":[155],"W4-B-TG-SQ-P-BO-row":[125,125,125],"W4-B-TG-BP-T-TOP-row":[147.5],"W4-B-TG-BP-T-BO-row":[137.5,137.5],"W4-B-TG-DL-P-TOP-row":[160],"W4-B-TG-DL-P-BO-row":[125,125],"W4-B-TG-BP-I-TOP-row":[212.5],"W4-B-TG-BP-I-BO-row":[172.5,172.5,172.5],"W4-press":[null,null],"W4-row":[null,null,null],"W4-tri":[null,null]}}</script>
+<dialog id="calculator" aria-labelledby="calcTitle"><div class="calcBody">
+ <div class="heading"><h2 id="calcTitle">重量计算器</h2><button id="closeCalc" aria-label="关闭计算器">关闭</button></div>
+ <label>训练日与动作<select id="calcModule"></select></label>
+ <div class="calcFields">
+  <label>重量 kg<input id="calcKg" type="number" inputmode="decimal" min="0.01" max="1000" step="any" placeholder="kg"></label>
+  <label>次数<input id="calcReps" type="number" inputmode="numeric" min="1" max="12" step="1" placeholder="1–12"></label>
+  <label>RPE<input id="calcRpe" type="number" inputmode="decimal" min="5" max="10" step="0.5" placeholder="5–10"></label>
+ </div>
+ <div class="calcValue" aria-live="polite"><span>预估 1RM</span><b id="calcMax">— kg</b><div id="calcMath">输入实做数据，按 RTS 百分比表计算</div></div>
+ <label>预览范围<select id="calcRange"><option value="day">仅选中训练日 · 主组与回组</option><option value="future">本周及后续周 · 同一训练日与动作</option></select></label>
+ <div><b>计划重量预览</b><div id="calcPreview" aria-live="polite"></div></div>
+ <small id="calcHint"></small>
+ <div class="calcFooter"><button id="undoCalc">撤销上次应用</button><button id="cancelCalc">不应用</button><button class="primary" id="applyCalc" disabled>应用到本机计划</button></div>
+ <small>按原处方百分比和重量步长换算。只调整未填写的组，保留组次、RPE 和实做。仅保存在此浏览器，导出 JSON 可备份。教练指令与当日 RPE 上限优先。</small>
+</div></dialog>
+<script id="plan" type="application/json">{"block":{"id":"block-b-tg-development-01","name":"Block B · T&G 230 Road / Development 01","start":"2026-12-15","status":"进行中","refs":{"S":167.5,"B":220,"D":175},"inc":2.5,"modules":[{"slot":"SQ-S","strategyId":"B-TG-SQ-S-BO","version":1,"title":"Block B · 竞赛深蹲 · Back-off 3×6","rows":[{"id":"B-TG-SQ-S-TOP-row","day":"D1","lift":"S","name":"竞赛深蹲 · Top Triple","sets":[1,1,1,1],"reps":["3","3","3","3"],"p":[76.1194,79.1045,83.58209,74.6269],"r":["6","6–7","7","6"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-SQ-S-TOP","version":1,"title":"Block B · 竞赛深蹲 · Top Triple 1×3"}},"autoCap":[84,84,84,84]},{"id":"B-TG-SQ-S-BO-row","day":"D1","lift":"S","name":"竞赛深蹲 · Back-off","sets":[3,3,3,3],"reps":["6","6","6","6"],"p":[64.1791,65.6716,71.64179,67.1642],"r":["6","6–7","7","7"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5}]},"autoCap":[75,75,75,75]}],"topStrategyId":"B-TG-SQ-S-TOP","topVersion":1,"topTitle":"Block B · 竞赛深蹲 · Top Triple 1×3","splitTop32":true},{"slot":"BP-S","strategyId":"B-TG-BP-S-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 3×10","rows":[{"id":"B-TG-BP-S-TOP-row","day":"D1","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[84.0909,85.2273,86.3636,87.5],"r":["6–7","6–7","7","7"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-S-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[93,93,93,93]},{"id":"B-TG-BP-S-BO-row","day":"D1","lift":"B","name":"T&G 卧推 · Back-off","sets":[3,3,3,3],"reps":["10","10","10","10"],"p":[63.6364,64.7727,65.9091,67.0455],"r":["6–7","7","7–7.5","7.5–8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[67,67,67,67.05]}],"topStrategyId":"B-TG-BP-S-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"BP-V","strategyId":"B-TG-BP-V-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 4×7","rows":[{"id":"B-TG-BP-V-TOP-row","day":"D2","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[86.3636,87.5,88.6364,89.7727],"r":["6–7","6.5–7","7–7.5","7–7.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-V-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[93,93,93,93]},{"id":"B-TG-BP-V-BO-row","day":"D2","lift":"B","name":"T&G 卧推 · Back-off","sets":[4,4,4,4],"reps":["7","7","7","7"],"p":[68.1818,70.4545,72.72727,72.7273],"r":["7","7–7.5","7.5–8","8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[73,73,73,73]}],"topStrategyId":"B-TG-BP-V-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"ACC-P","strategyId":"ACC-P01","version":1,"title":"双杠一级辅助 / 3×6–8","rows":[{"id":"dip","day":"D2","lift":"A","name":"负重双杠臂屈伸","sets":[3,3,3,3],"reps":["6–8","7","6–8","6–8"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,75,null,null]}]},{"slot":"SQ-P","strategyId":"B-TG-SQ-P-BO","version":1,"title":"Block B · 竞赛深蹲 · Back-off 3×5","rows":[{"id":"B-TG-SQ-P-TOP-row","day":"D3","lift":"S","name":"竞赛深蹲 · Top Triple","sets":[1,1,1,1],"reps":["3","3","3","3"],"p":[82.0896,86.5672,89.5522,92.5373],"r":["7","7.5–8","8–8.5","9–9.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":9.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-SQ-P-TOP","version":1,"title":"Block B · 竞赛深蹲 · Top Triple 1×3"}},"autoCap":[84,84,84,84]},{"id":"B-TG-SQ-P-BO-row","day":"D3","lift":"S","name":"竞赛深蹲 · Back-off","sets":[3,4,2,3],"reps":["5","3","5","5"],"p":[70.1493,79.1045,74.6269,74.6269],"r":["6.5–7","7–7.5","7–7.5","7.5–8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[77,77,77,77]}],"topStrategyId":"B-TG-SQ-P-TOP","topVersion":1,"topTitle":"Block B · 竞赛深蹲 · Top Triple 1×3","splitTop32":true},{"slot":"BP-T","strategyId":"B-TG-BP-T-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 2×4","rows":[{"id":"B-TG-BP-T-TOP-row","day":"D3","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[65.9091,65.9091,67.0455,67.0455],"r":["≤6","≤6","≤6","≤6"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":6,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-T-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[67.5,67.5,67.5,67.5]},{"id":"B-TG-BP-T-BO-row","day":"D3","lift":"B","name":"T&G 卧推 · Back-off","sets":[2,2,2,2],"reps":["4","4","4","4"],"p":[60.2273,61.3636,62.5,62.5],"r":["≤6","≤6","≤6","≤6"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":6,"descending":[],"step":2.5}]},"autoCap":[67.5,67.5,67.5,67.5]}],"topStrategyId":"B-TG-BP-T-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"DL-P","strategyId":"B-TG-DL-P-BO","version":1,"title":"Block B · 竞赛硬拉 · Back-off 2×5","rows":[{"id":"B-TG-DL-P-TOP-row","day":"D3","lift":"D","name":"竞赛硬拉 · Top Triple","sets":[1,1,1,1],"reps":["3","3","3","3"],"p":[80,84.2857,91.42857,91.4286],"r":["7","7–7.5","8–8.5","9–9.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":9.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-DL-P-TOP","version":1,"title":"Block B · 竞赛硬拉 · Top Triple 1×3"}},"autoCap":[84,84,84,84]},{"id":"B-TG-DL-P-BO-row","day":"D3","lift":"D","name":"竞赛硬拉 · Back-off","sets":[2,2,2,2],"reps":["5","5","5","5"],"p":[65.7143,70,80,71.4286],"r":["6.5–7","7","7–7.5","7.5–8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[77,77,77,77]}],"topStrategyId":"B-TG-DL-P-TOP","topVersion":1,"topTitle":"Block B · 竞赛硬拉 · Top Triple 1×3","splitTop32":true},{"slot":"BP-I","strategyId":"B-TG-BP-I-BO","version":1,"title":"Block B · T&G 卧推 · Back-off 3×5","rows":[{"id":"B-TG-BP-I-TOP-row","day":"D4","lift":"B","name":"T&G 卧推 · Top Single","sets":[1,1,1,1],"reps":["1","1","1","1"],"p":[89.7727,89.7727,95.45455,96.5909],"r":["7–7.5","≤7","8","8–8.5"],"kg":[null,null,null,null],"hier":{"role":"Primary Top","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Adjusted","cap":8.5,"descending":[],"step":2.5}],"topStrategy":{"id":"B-TG-BP-I-TOP","version":1,"title":"Block B · T&G 卧推 · Top Single 1×1"}},"autoCap":[93,93,94.32,96.6]},{"id":"B-TG-BP-I-BO-row","day":"D4","lift":"B","name":"T&G 卧推 · Back-off","sets":[3,3,3,3],"reps":["5","5","5","5"],"p":[75,76.1364,77.2727,78.4091],"r":["7","7–7.5","7.5–8","8"],"kg":[null,null,null,null],"hier":{"role":"Back-off Group","weeks":[{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":7.5,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5},{"mode":"Reference 1RM %","anchor":"","value":null,"dropBase":"Planned","execution":"RPE Cap","cap":8,"descending":[],"step":2.5}]},"autoCap":[77,77,77.28,78.41]}],"topStrategyId":"B-TG-BP-I-TOP","topVersion":1,"topTitle":"Block B · T&G 卧推 · Top Single 1×1","splitTop32":true},{"slot":"ACC-S","strategyId":"ACC-S01","version":1,"title":"固定器械 / 2×8–12 + 3×8–12 + 2×10–15","rows":[{"id":"press","day":"D4","lift":"A","name":"固定器械推胸","sets":[2,2,2,2],"reps":["8–12","8–12","8–12","8–12"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,null,null,null]},{"id":"row","day":"D4","lift":"A","name":"固定器械划船","sets":[3,3,3,3],"reps":["8–12","8–12","8–12","8–12"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,null,null,null]},{"id":"tri","day":"D4","lift":"A","name":"绳索三头下压","sets":[2,2,2,2],"reps":["10–15","10–15","10–15","10–15"],"p":null,"r":["7–8","7–8","7–8","7–8"],"kg":[null,null,null,null]}]}],"phases":{"S":["Development","Development","Intensification","Test"],"B":["Development","Development","Development","Development"],"D":["Development","Development","Intensification","Test"]},"logs":{},"days":{},"review":{},"note":"W2｜T&G 卧推触胸即推，不反弹。周二 187.5 kg 首次 ≤RPE 6.5、周四 192.5 kg 首次低于 RPE 7，动作稳定才同重重复一次。周六轻卧推 ≤RPE 6。周日先做 197.5 kg × 1，≤RPE 6.5 加到 202.5 kg，RPE 7 加到 200 kg，超过 7 停止重单。主单次目标 RPE 7.5–8。若准备组已达 RPE 8，回组酌情减重 2.5–5 kg。\nW2｜周六深蹲 145 kg × 3、回组 132.5 kg 做 4 组 × 3 次。硬拉 147.5 kg × 3、回组 122.5 kg 做 2 组 × 5 次。热身不佳时分别退回 142.5 kg 和 145 kg，硬拉逐次落地重置。\nW3–W4｜深蹲顶组 150 → 155 kg × 3，硬拉 152.5 → 160 kg × 3。分别按 W3 顶组 ≤RPE 8.5、技术稳定、W4 热身正常决定是否挑战。W4 保留回组量。周日卧推 W3 暂定 205–207.5 kg × 1，上限 RPE 8。仅当 207.5 kg ≤RPE 8、动作稳定、回组和恢复正常时，W4 尝试 212.5 kg × 1；否则维持或降重 2.5–5 kg。长期 T&G 目标 230 kg。疼痛或技术明显异常时停下相关动作。","origin":"独立手动编程 · ROAD TO 220KG.xlsx / Week 6–13：4×10、5×8、5×5与单次并行；历史记录不全标注T&G，不能认定所有历史组均为T&G。","reason":"W2｜T&G 卧推触胸即推，不反弹。周二 187.5 kg 首次 ≤RPE 6.5、周四 192.5 kg 首次低于 RPE 7，动作稳定才同重重复一次。周六轻卧推 ≤RPE 6。周日先做 197.5 kg × 1，≤RPE 6.5 加到 202.5 kg，RPE 7 加到 200 kg，超过 7 停止重单。主单次目标 RPE 7.5–8。若准备组已达 RPE 8，回组酌情减重 2.5–5 kg。\nW2｜周六深蹲 145 kg × 3、回组 132.5 kg 做 4 组 × 3 次。硬拉 147.5 kg × 3、回组 122.5 kg 做 2 组 × 5 次。热身不佳时分别退回 142.5 kg 和 145 kg，硬拉逐次落地重置。\nW3–W4｜深蹲顶组 150 → 155 kg × 3，硬拉 152.5 → 160 kg × 3。分别按 W3 顶组 ≤RPE 8.5、技术稳定、W4 热身正常决定是否挑战。W4 保留回组量。周日卧推 W3 暂定 205–207.5 kg × 1，上限 RPE 8。仅当 207.5 kg ≤RPE 8、动作稳定、回组和恢复正常时，W4 尝试 212.5 kg × 1；否则维持或降重 2.5–5 kg。长期 T&G 目标 230 kg。疼痛或技术明显异常时停下相关动作。","created":"2026-12-12T04:17:09.088Z","splitTop32":true,"programKey":"BLOCK-B-TG-01","benchStyle":"T&G","liftboardOwner":"7c183f64-0cc8-4f83-b7da-ae32f53c9c05","sessionCues":{"W2-B-TG-BP-S-TOP-row":{"text":"187.5 kg 首组 ≤RPE 6.5 且动作稳定，可同重再做 1 次。第二组上限 RPE 7。","option":[[6.5,187.5]]},"W2-B-TG-BP-V-TOP-row":{"text":"192.5 kg 首组低于 RPE 7 且动作稳定，可同重再做 1 次。达到 7 则结束重单。","option":[[6.5,192.5]]},"W2-B-TG-SQ-P-TOP-row":{"text":"热身不佳改为 142.5 kg × 3。"},"W2-B-TG-SQ-P-BO-row":{"text":"4 组 × 3 次。热身不佳退回 120 kg 做 3 组 × 5 次。"},"W2-B-TG-DL-P-TOP-row":{"text":"每次落地重置。热身不佳改为 145 kg × 3。"},"W2-B-TG-DL-P-BO-row":{"text":"热身不佳退回 120 kg 做 2 组 × 5 次。"},"W2-B-TG-BP-I-TOP-row":{"text":"准备单次 197.5 kg。≤RPE 6.5 再推 202.5 kg，RPE 7 再推 200 kg，主单次目标 RPE 7.5–8。超过 7 结束重单，达到 8 回组酌情减重。","option":[[6.5,202.5],[7,200]]},"W3-B-TG-BP-I-TOP-row":{"text":"视 W2 表现与当天状态选 205 或 207.5 kg，单次上限 RPE 8，不强行加重。"},"W4-B-TG-BP-I-TOP-row":{"text":"仅当 W3 的 207.5 kg ≤RPE 8、技术稳定、回组和恢复正常时尝试 212.5 kg。否则维持或降重 2.5–5 kg。"}},"previousPlan":"p69cqm","carryWeeks":2,"d1GripFrom":2},"planned":{"W1-B-TG-SQ-S-TOP-row":[127.5],"W1-B-TG-SQ-S-BO-row":[107.5,107.5,107.5],"W1-B-TG-BP-S-TOP-row":[185],"W1-B-TG-BP-S-BO-row":[140,140,140],"W1-B-TG-BP-V-TOP-row":[190],"W1-B-TG-BP-V-BO-row":[150,150,150,150],"W1-dip":[null,null,null],"W1-B-TG-SQ-P-TOP-row":[137.5],"W1-B-TG-SQ-P-BO-row":[117.5,117.5,117.5],"W1-B-TG-BP-T-TOP-row":[145],"W1-B-TG-BP-T-BO-row":[132.5,132.5],"W1-B-TG-DL-P-TOP-row":[140],"W1-B-TG-DL-P-BO-row":[115,115],"W1-B-TG-BP-I-TOP-row":[197.5],"W1-B-TG-BP-I-BO-row":[165,165,165],"W1-press":[null,null],"W1-row":[null,null,null],"W1-tri":[null,null],"W2-B-TG-SQ-S-TOP-row":[132.5],"W2-B-TG-SQ-S-BO-row":[110,110,110],"W2-B-TG-BP-S-TOP-row":[187.5],"W2-B-TG-BP-S-BO-row":[142.5,142.5,142.5],"W2-B-TG-BP-V-TOP-row":[192.5],"W2-B-TG-BP-V-BO-row":[155,155,155,155],"W2-dip":[75,75,75],"W2-B-TG-SQ-P-TOP-row":[145],"W2-B-TG-SQ-P-BO-row":[132.5,132.5,132.5,132.5],"W2-B-TG-BP-T-TOP-row":[145],"W2-B-TG-BP-T-BO-row":[135,135],"W2-B-TG-DL-P-TOP-row":[147.5],"W2-B-TG-DL-P-BO-row":[122.5,122.5],"W2-B-TG-BP-I-TOP-row":[197.5],"W2-B-TG-BP-I-BO-row":[167.5,167.5,167.5],"W2-press":[null,null],"W2-row":[null,null,null],"W2-tri":[null,null],"W3-B-TG-SQ-S-TOP-row":[140],"W3-B-TG-SQ-S-BO-row":[120,120,120],"W3-B-TG-BP-S-TOP-row":[190],"W3-B-TG-BP-S-BO-row":[145,145,145],"W3-B-TG-BP-V-TOP-row":[195],"W3-B-TG-BP-V-BO-row":[160,160,160,160],"W3-dip":[null,null,null],"W3-B-TG-SQ-P-TOP-row":[150],"W3-B-TG-SQ-P-BO-row":[125,125],"W3-B-TG-BP-T-TOP-row":[147.5],"W3-B-TG-BP-T-BO-row":[137.5,137.5],"W3-B-TG-DL-P-TOP-row":[160],"W3-B-TG-DL-P-BO-row":[140,140],"W3-B-TG-BP-I-TOP-row":[210],"W3-B-TG-BP-I-BO-row":[170,170,170],"W3-press":[null,null],"W3-row":[null,null,null],"W3-tri":[null,null],"W4-B-TG-SQ-S-TOP-row":[125],"W4-B-TG-SQ-S-BO-row":[112.5,112.5,112.5],"W4-B-TG-BP-S-TOP-row":[192.5],"W4-B-TG-BP-S-BO-row":[147.5,147.5,147.5],"W4-B-TG-BP-V-TOP-row":[197.5],"W4-B-TG-BP-V-BO-row":[160,160,160,160],"W4-dip":[null,null,null],"W4-B-TG-SQ-P-TOP-row":[155],"W4-B-TG-SQ-P-BO-row":[125,125,125],"W4-B-TG-BP-T-TOP-row":[147.5],"W4-B-TG-BP-T-BO-row":[137.5,137.5],"W4-B-TG-DL-P-TOP-row":[160],"W4-B-TG-DL-P-BO-row":[125,125],"W4-B-TG-BP-I-TOP-row":[212.5],"W4-B-TG-BP-I-BO-row":[172.5,172.5,172.5],"W4-press":[null,null],"W4-row":[null,null,null],"W4-tri":[null,null]}}</script>
 <script>
 
 'use strict';const payload=JSON.parse(document.getElementById('plan').textContent),P=payload.block,K=payload.planned,$=id=>document.getElementById(id),E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),days=['周二','周四','周六','周日'],offsets=[0,2,4,5],rows=P.modules.flatMap(m=>m.rows),key=(w,id)=>'W'+(w+1)+'-'+id,sig=JSON.stringify(P.modules),store='liftboard-export:'+P.liftboardOwner+':'+P.id+':'+P.start+':'+hash(sig);function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0).toString(36)}let state={logs:structuredClone(P.logs||{}),days:structuredClone(P.days||{})},week=0;try{
@@ -364,7 +292,7 @@ function date(w,i){let d=new Date(P.start+'T12:00:00Z');d.setUTCDate(d.getUTCDat
 function en(w,r){return state.logs[key(w,r.id)]??={sets:[],note:''}}
 function day(w,d){let k=key(w,d);if(typeof state.days[k]==='string')state.days[k]={note:state.days[k]};return state.days[k]??={}}
 function save(){try{localStorage.setItem(store,JSON.stringify(state));$('status').className='';$('status').textContent='已本地保存'}catch(e){$('status').className='bad';$('status').textContent='保存失败，请立即导出JSON'}progress()}
-function planned(r,w,j){let cfg=r.hier?.weeks?.[w],mode=cfg?.mode;let fallback=state.edits?.[w]?.some(x=>x.id===r.id)?localWeekly.load(w,r):K[key(w,r.id)]?.[j];if(mode==='Actual Top %'||(mode==='Load Drop'&&cfg.dropBase==='Actual')){let m=P.modules.find(x=>x.rows.some(x=>x.id===r.id)),a=m?.rows.find(x=>x.id===cfg.anchor);if(!a)return null;let target=parseInt(a.reps[w]),cap=a.hier?.weeks?.[w]?.cap??9,logs=state.logs[key(w,a.id)]?.sets||[],f=state.days[key(w,a.day)]||{};if(+f.pain>0)return null;let candidates=logs.slice(0,+a.sets[w]).filter(x=>x&&x.kg!==''&&x.kg!=null&&+x.kg>0&&+x.reps>=target&&x.rpe!==''&&x.rpe!=null&&+x.rpe>=1&&+x.rpe<=Math.min(9,cap));if(!candidates.length)return null;let top=Math.max(...candidates.map(x=>+x.kg)),v=mode==='Actual Top %'?top*Number(cfg.value)/100:top-Number(cfg.value);return v>=0?Math.round(v/P.inc)*P.inc:null}return fallback??null}
+function planned(r,w,j){let cfg=r.hier?.weeks?.[w],mode=cfg?.mode;const local=state.weights?.[calcKey(r,w,j)];if(Number.isFinite(local)&&local>0&&local<=1000)return local;const edit=state.edits?.[w]?.find(x=>x.id===r.id&&x.after!=null&&x.after!==x.before);let fallback=edit?+edit.after:K[key(w,r.id)]?.[j];if(mode==='Actual Top %'||(mode==='Load Drop'&&cfg.dropBase==='Actual')){let m=P.modules.find(x=>x.rows.some(x=>x.id===r.id)),a=m?.rows.find(x=>x.id===cfg.anchor);if(!a)return null;let target=parseInt(a.reps[w]),cap=a.hier?.weeks?.[w]?.cap??9,logs=state.logs[key(w,a.id)]?.sets||[],f=state.days[key(w,a.day)]||{};if(+f.pain>0)return null;let candidates=logs.slice(0,+a.sets[w]).filter(x=>x&&x.kg!==''&&x.kg!=null&&+x.kg>0&&+x.reps>=target&&x.rpe!==''&&x.rpe!=null&&+x.rpe>=1&&+x.rpe<=Math.min(9,cap));if(!candidates.length)return null;let top=Math.max(...candidates.map(x=>+x.kg)),v=mode==='Actual Top %'?top*Number(cfg.value)/100:top-Number(cfg.value);return v>=0?Math.round(v/P.inc)*P.inc:null}return fallback??null}
 function progress(){
  let n=0,t=0,x=0;
  for(const r of rows)r.sets.forEach((p,w)=>{
@@ -435,6 +363,8 @@ function changeExtra(r,add){
  return true
 }
 $('content').addEventListener('click',event=>{
+ const calc=event.target.closest('button[data-calc]');
+ if(calc)return openCalc(+calc.dataset.calc);
  const button=event.target.closest('button[data-add],button[data-undo]');
  if(!button)return;
  const add=button.dataset.add!=null,r=rows.find(x=>x.id===(button.dataset.add??button.dataset.undo));
@@ -446,7 +376,9 @@ $('content').addEventListener('click',event=>{
 });
 function renderExercise(r){
  const a=en(week,r),h=r.hier?.weeks?.[week];
- return '<div class="exercise"><div class="exerciseTitle"><h3>'+E(r.name)+'</h3><div class="sub">'+
+ return '<div class="exercise"><div class="exerciseTitle"><h3>'+E(planName(r,week))+'</h3><div class="sub">'+
+  (P.refs[r.lift]&&r.lift!=='A'?'<button class="calcLink" data-calc="'+P.modules.findIndex(m=>m.rows.some(x=>x.id===r.id))+'">计算重量</button>':'')+
+  (Array.from({length:+r.sets[week]},(_,i)=>state.weights?.[calcKey(r,week,i)]).some(Boolean)?'<span class="calcTag">已按计算器调整</span>':'')+
   (r.hier?.role?'<span class="chip">'+E(r.hier.role)+'</span>':'')+
   E(r.sets[week])+' × '+E(r.reps[week])+' · 目标 RPE '+E(r.r[week])+(h?.execution?' · '+E(h.execution):'')+'</div></div>'+
   (cueFor(r)?.text?'<div class="cue">'+E(cueFor(r).text)+'</div>':'')+
@@ -492,579 +424,125 @@ function change(e){let t=e.target,d=t.dataset,v=t.value;if(t.type==='number'&&v!
  document.querySelectorAll('[data-single]').forEach(el=>{el.textContent=nextSingle(rows.find(r=>r.id===el.dataset.single))});
  document.querySelectorAll('[data-planned]').forEach(el=>{let p=planned(rows.find(r=>r.id===el.dataset.planned),week,+el.dataset.index);el.classList.toggle('auto',p==null);el.textContent=p==null?'自调节 / 待锚点':p+' kg'})}
 document.addEventListener('input',change);document.addEventListener('change',change);
-$('backup').onclick=()=>{let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({...P,logs:state.logs,days:state.days,localEdits:state.edits,localLocks:state.locks},null,2)],{type:'application/json'}));a.href=u;a.download='block'+P.start.replace(/-/g,'')+'-feedback.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+$('backup').onclick=()=>{let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({...P,logs:state.logs,days:state.days,localEdits:state.edits,localLocks:state.locks,localWeights:state.weights},null,2)],{type:'application/json'}));a.href=u;a.download='block'+P.start.replace(/-/g,'')+'-feedback.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
 $('restore').onclick=()=>$('file').click();
 $('file').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if((x.liftboardOwner&&x.liftboardOwner!==P.liftboardOwner)||x.id!==P.id||x.start!==P.start||JSON.stringify(x.modules)!==sig||!x.logs||!x.days||rows.some(r=>r.sets.some((n,w)=>{
  const log=x.logs[key(w,r.id)];
  return log&&(!Array.isArray(log.sets)||log.sets.length>Number(n)+50)
-})))throw Error('反馈与当前计划不匹配');if(confirm('恢复此反馈？将替换本页现有记录。')){const prev=state;state={logs:x.logs,days:x.days,edits:x.localEdits,locks:x.localLocks};try{refreshLocalTraining()}catch(err){state=prev;refreshLocalTraining();throw err}save()}}catch(err){alert(err.message)}e.target.value=''};
-// This closure works on a copy of the signed-off plan. Local changes never alter its storage key.
-const localWeekly=(()=>{
- function selectOpts(a,v){return a.map(o=>{let [val,txt]=Array.isArray(o)?o:[o,o];return `<option value="${esc(val)}" ${String(val)===String(v)?'selected':''}>${esc(txt)}</option>`}).join('')}
-const $=id=>document.getElementById(id), clone=x=>JSON.parse(JSON.stringify(x)), KEY='rts-modular-hybrid-v2', OLD='rts-hybrid-blockA-v1', L=['S','B','D'], names={S:'深蹲',B:'卧推',D:'硬拉',A:'辅助'}, W=[0,1,2,3], uid=()=>crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2), esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x])), fmt=x=>Number(Number(x).toFixed(2)).toString(), arr=x=>W.map(()=>x), days=[{id:'D1',dow:'周二',title:'基础容量日',desc:'S 中 / B 中'},{id:'D2',dow:'周四',title:'卧推容量主日',desc:'B 高 + 双杠一级辅助'},{id:'D3',dow:'周六',title:'SBD 专项日',desc:'S 高 / B 低 / D 高'},{id:'D4',dow:'周日',title:'卧推强度主日',desc:'B 高 + 固定器械'}];
-let view='dash', editingStrategy=null, editingBlock=null, builder=null, analytics={slot:'BP-V',row:'',reps:7,rpe:8}, openRows=new Set(), selectedDay='all';const B=()=>db.blocks.find(b=>b.id===db.active), rows=b=>b.modules.flatMap(m=>m.rows.map(r=>({...r,slot:m.slot,strategyId:m.strategyId,version:m.version}))), key=(w,id)=>`W${w+1}-${id}`, entry=(b,w,r)=>b.logs[key(w,r.id)]||{sets:[],note:''}, getEntry=(b,w,r)=>b.logs[key(w,r.id)]??=( {sets:[],note:''} ), valid=s=>s&&s.kg!==''&&s.kg!=null&&Number.isFinite(+s.kg)&&+s.kg>=0&&s.reps!==''&&s.reps!=null&&Number.isInteger(+s.reps)&&+s.reps>0&&s.rpe!==''&&s.rpe!=null&&+s.rpe>=1&&+s.rpe<=10;
-function rx(b,r,w){let p=r.p?.[w]??null,override=r.kg[w];let kg=override!=null?Number(override):p==null?null:+(Math.round(b.refs[r.lift]*p/100/b.inc)*b.inc).toFixed(2);return {kg,p:override!=null&&r.lift!=='A'?+(kg/b.refs[r.lift]*100).toFixed(1):p,r:r.r[w],sets:+r.sets[w],reps:r.reps[w],fixed:override!=null}}
-const count=(b,w,r)=>entry(b,w,r).sets.slice(0,+r.sets[w]).filter(valid).length, expected=(b,w)=>rows(b).reduce((n,r)=>n+ +r.sets[w],0), logged=(b,w)=>rows(b).reduce((n,r)=>n+count(b,w,r),0), total=(b,fn)=>W.reduce((n,w)=>n+fn(b,w),0), locked=b=>b.status==='已归档';
-
-const anNum=x=>x!==''&&x!=null&&Number.isFinite(Number(x)), anMean=a=>a.length?a.reduce((s,x)=>s+x,0)/a.length:null, anPct=x=>x==null?'—':(100*x).toFixed(0)+'%', anFmt=x=>x==null?'—':fmt(x), anRound=(v,inc)=>Math.round(v/inc)*inc, anDown=(v,inc)=>Math.floor((v+1e-8)/inc)*inc;
-function rpeBounds(v){let s=String(v??'').trim(),a=s.match(/\d+(?:\.\d+)?/g)?.map(Number)||[];if(!a.length||a.some(n=>n<1||n>10))return null;return {low:/≤|<=|^</.test(s)?1:a[0],high:a.at(-1)}}
-function repBounds(v){let a=String(v).match(/^\s*(\d+)(?:\s*[–—-]\s*(\d+))?\s*$/);return a?{low:+a[1],high:+(a[2]||a[1])}:null}
-function hasActual(s){return s&&anNum(s.kg)&&+s.kg>=0&&+s.kg<=1000&&anNum(s.reps)&&Number.isInteger(+s.reps)&&+s.reps>=0&&+s.reps<=100}
-function hasRpe(s){return hasActual(s)&&anNum(s.rpe)&&+s.rpe>=1&&+s.rpe<=10}
-function anFeedback(b,w,day){let a=b.days[key(w,day)];return a&&typeof a==='object'?a:{note:typeof a==='string'?a:''}}
-function riskText(s){return /疼痛|刺痛|锐痛|受伤|伤病|技术失控|动作失控|暂停不够|不合格赛停|失败|被压|陨落|力竭|\bpain\b|\binjur|\bfail|\bgrind|\bT&G\b|touch.and.go/i.test(String(s||'').replace(/无疼痛|没有疼痛|不疼痛|无伤病|没有受伤|无不适|no pain|pain.free/gi,''))}
-function capFor(r,w){let n=parseInt(r.reps[w]);if(r.day==='D3'&&r.lift==='B')return 67.5;if(n===1)return r.lift==='B'?93:92;if(n===2)return 87;if(n===3)return 84;if(n===4)return 80;if(n===5)return 77;if(n===6)return 75;if(n===7)return 73;if(n===8)return 71;if(n>=10)return 67;return 69}
-function roles31(){return ['Primary Top','Secondary Top','Back-off Group','Supplemental','Accessory']}
-function modes31(){return ['Reference 1RM %','Fixed Weight','Planned Top %','Actual Top %','Load Drop','RPE Only','Legacy']}
-function executions31(){return ['Fixed Load','RPE Adjusted','RPE Cap','RPE Stop','Preset Descending']}
-function hierRole(r,rr){if(r.hier?.role)return r.hier.role;if(r.lift==='A')return 'Accessory';if(/back.off|回组/i.test(r.name))return 'Back-off Group';if(/single|top set|重单|主组/i.test(r.name))return rr.find(x=>x!==r&&/single|top set|重单|主组/i.test(x.name)&&rr.indexOf(x)<rr.indexOf(r))?'Secondary Top':'Primary Top';return 'Back-off Group'}
-function hierDefault(r,rr){return {role:hierRole(r,rr),weeks:W.map(w=>({mode:'Legacy',anchor:'',value:null,dropBase:'Planned',execution:r.lift==='A'?'RPE Adjusted':hierRole(r,rr)==='Back-off Group'?'RPE Cap':'RPE Adjusted',cap:null,descending:[],step:2.5}))}}
-function hierConfig(b,r){let m=b.modules.find(m=>m.rows.some(x=>x.id===r.id));return r.hier||hierDefault(r,m?.rows||[r])}
-const legacyRx31=rx;
-function base31(b,r,w){let p=legacyRx31(b,r,w),c=hierConfig(b,r).weeks[w],ref=b.refs[r.lift];if(c.mode==='Reference 1RM %')p.kg=r.p?.[w]==null?null:anRound(ref*r.p[w]/100,b.inc);else if(c.mode==='Fixed Weight')p.kg=r.kg[w];else if(c.mode==='RPE Only')p.kg=null;else if(['Planned Top %','Actual Top %','Load Drop'].includes(c.mode)){let m=b.modules.find(m=>m.rows.some(x=>x.id===r.id)),a=m?.rows.find(x=>x.id===c.anchor);if(!a||m.rows.indexOf(a)>=m.rows.findIndex(x=>x.id===r.id))p.kg=null;else{let k=base31(b,a,w).kg;p.kg=k==null?null:Math.max(0,anRound(c.mode==='Load Drop'?k-Number(c.value):k*Number(c.value)/100,b.inc))}}if(c.execution==='Preset Descending'&&c.descending?.length)p.kg=+c.descending[0];if(c.mode!=='Legacy'||c.execution==='Preset Descending')p.p=c.mode==='Reference 1RM %'&&c.execution!=='Preset Descending'?r.p?.[w]??null:p.kg==null||r.lift==='A'?null:+(p.kg/ref*100).toFixed(1);let rb=rpeBounds(p.r);if(c.cap!=null&&rb&&c.cap<rb.high)p.r=c.cap<rb.low||rb.low===1?'≤'+c.cap:rb.low===c.cap?String(c.cap):rb.low+'–'+c.cap;return p}
-rx=base31;
-function plannedSet(b,r,w,i){let c=hierConfig(b,r).weeks[w];return c.execution==='Preset Descending'?c.descending[i]??null:rx(b,r,w).kg}
-
-function dates(b,w,index){
- if(!b.start)return '';
- let d=new Date(b.start+'T12:00:00Z');if(!isFinite(+d))return '';
- d.setUTCDate(d.getUTCDate()+w*7+[0,2,4,5][index]);
- return String(d.getUTCMonth()+1).padStart(2,'0')+'.'+String(d.getUTCDate()).padStart(2,'0');
+})))throw Error('反馈与当前计划不匹配');if(confirm('恢复此反馈？将替换本页现有记录。')){const prev=state;state={logs:x.logs,days:x.days,edits:x.localEdits,locks:x.localLocks,weights:x.localWeights};try{refreshLocalTraining()}catch(err){state=prev;refreshLocalTraining();throw err}save()}}catch(err){alert(err.message)}e.target.value=''};
+// Effective repetitions at RPE 10, including half steps, using the RTS chart.
+const rts=[100,97.8,95.5,93.9,92.2,90.7,89.2,87.8,86.3,85,83.7,82.4,81.1,79.9,78.6,77.4,76.2,75.1,73.9,72.3,70.7,69.4,68,66.7,65.3,64,62.6,61.3,59.9,58.6];
+function estimate(kg,reps,rpe){
+ if(!(kg>0&&kg<=1000&&Number.isInteger(reps)&&reps>=1&&reps<=12&&rpe>=5&&rpe<=10&&Number.isInteger(rpe*2)))return null;
+ const pct=rts[(reps-1+10-rpe)*2];
+ return pct?{pct,max:kg*100/pct}:null
 }
-
-const chartSlots={B:'BP-I',S:'SQ-P',D:'DL-P'};
-
-function chartRow(b,l){
- const all=rows(b).filter(r=>r.lift===l),slot=b.chartFocus?.[l]||chartSlots[l];
- return all.find(r=>r.slot===slot&&hierConfig(b,r).role==='Primary Top')
-  ||all.find(r=>r.slot===slot&&W.some(w=>+r.sets[w]===1))
-  ||all.filter(r=>hierConfig(b,r).role==='Primary Top').sort((a,c)=>(rx(b,c,3).kg||0)-(rx(b,a,3).kg||0))[0];
+function recorded(r,w,i){
+ const s=state.logs[key(w,r.id)]?.sets?.[i];
+ return ['kg','reps','rpe','adjust'].some(f=>s?.[f]!=null&&s[f]!=='')
 }
-
-// Both views derive a fresh proposal from the same athlete snapshot. No writes here.
-const weekly = (() => {
- const ui={lift:'B',row:'',source:null,scenario:0,overrides:new Map(),only:false};
- const coach=()=>typeof roster!=='undefined';
- const filled=x=>x!=null&&String(x).trim()!=='';
- function started(b,w){
-  const prefix='W'+(w+1)+'-';
-  return Object.entries(b.logs).some(([k,e])=>k.startsWith(prefix)&&(filled(e?.note)||e?.sets?.some(s=>['kg','reps','rpe','adjust'].some(f=>filled(s?.[f])))))||
-   Object.entries(b.days).some(([k,d])=>k.startsWith(prefix)&&Object.values(d||{}).some(filled));
+function calcKey(r,w,i){return key(w,r.id)+'#'+i}
+function planName(r,w){
+ if(P.d1GripFrom!=null&&w>=P.d1GripFrom&&r.day==='D1'&&r.lift==='B'){
+  return /Top/.test(r.hier?.role||r.name)?'T&G 卧推 · '+(/Secondary/.test(r.hier?.role)?'次主组':'Top Single'):'窄距卧推 · Back-off'
  }
- function latest(b){return W.findLast(w=>started(b,w))??db.week}
- function nextDate(b){
-  let d=new Date(b.start+'T12:00:00Z');
-  if(!b.start||!isFinite(+d))return '';
-  d.setUTCDate(d.getUTCDate()+28);return d.toISOString().slice(0,10)
- }
- function prescription(b,r,w){
-  const p=rx(b,r,w);
-  if(p.kg!=null)p.kg=Number(p.kg);
-  return p
- }
- function evidence(b,r,w){
-  const p=prescription(b,r,w), goal=rpeBounds(p.r), reps=repBounds(p.reps), en=entry(b,w,r), d=anFeedback(b,w,r.day);
-  const regular=en.sets.slice(0,p.sets).filter(s=>s&&!s.extra), extra=en.sets.slice(p.sets).filter(hasActual);
-  const actual=regular.filter(hasActual), rated=actual.filter(hasRpe);
-  const skip=regular.some(s=>/跳过|Stop|未完成/.test(s.adjust));
-  const short=skip||actual.some(s=>+s.reps<(reps?.low||1));
-  const pain=+d.pain>0||/疼痛|刺痛|锐痛|受伤|失控|被压|腰痛|膝痛|肩痛|肘痛|背痛|扭伤|\bpain\b|injury/i.test([d.note,en.note].join(' ').replace(/无疼痛|没有疼痛|无痛|没有受伤|no pain|pain.free/gi,''));
-  const tired=+d.fatigue>=8||(filled(d.sleep)&&+d.sleep<5)||regular.some(s=>/技术调整|预防性降重/.test(s.adjust));
-  const high=rated.length?Math.max(...rated.map(s=>+s.rpe)):null;
-  const complete=p.sets>0&&actual.length===p.sets&&rated.length===p.sets;
-  const below=en.sets.slice(0,p.sets).some((s,i)=>!s?.extra&&hasActual(s)&&+s.kg<plannedSet(b,r,w,i));
-  const over=goal&&high!=null&&high>goal.high||regular.some(s=>/超标/.test(s.adjust))||/失败|力竭|\bfail(ed)?\b/i.test(en.note||'');
-  const easy=complete&&goal&&high<=(goal.low===1?goal.high:goal.low)-1&&!below&&!short&&!tired&&!extra.length&&!pain;
-  return {pain,tired,high,complete,below,over,easy,short,n:actual.length,rated:rated.length,extra:extra.length,goal,p,actual}
- }
- function ceiling(b,r,t,kg){
-  // Original coach targets may exceed the general cap. Never add to those targets.
-  const limit=Math.min(100,Math.max(capFor(r,t),Number(r.autoCap?.[t])||0));
-  return Math.max(kg,anDown(b.refs[r.lift]*limit/100,+b.inc))
- }
- function assess(b,r,w){
-  const t=(w+1)%4, a=evidence(b,r,w), base=prescription(b,r,t), c=hierConfig(b,r).weeks[t];
-  const x={r,a,base,kg:base.kg,role:hierConfig(b,r).role,reason:'按原计划',change:0,can:false};
-  const keep=reason=>({...x,reason});
-  if(a.pain)return keep('疼痛或技术风险，需复核');
-  if(!base.sets)return keep('本周未安排');
-  if(r.lift==='A')return keep('辅助项沿用次数与 RPE');
-  if(w!==3&&b.sessionCues?.[key(t,r.id)])return keep('保留教练单独指令');
-  if(c.execution==='Preset Descending')return keep('保留逐组递减重量');
-  if(c.anchor&&['Planned Top %','Actual Top %','Load Drop'].includes(c.mode))return keep('按主组联动');
-  if(!base.kg||!a.p.kg||!a.goal||!a.p.sets)return keep('沿用原处方');
-  if(String(base.reps)!==String(a.p.reps))return keep('目标次数变化，保留编排');
-  if(!a.n&&!a.short)return keep('等待实做');
-  if(a.actual.some(s=>+s.kg===0&&+s.reps>0))return keep('请核对实做重量');
-  const step=+b.inc;
-  x.can=true;
-  x.max=ceiling(b,r,t,base.kg);
-  const phase=String(b.phases?.[r.lift]?.[t]||'');
-  const protectedWeek=/pivot|deload|恢复|减量/i.test(phase)||base.kg<a.p.kg||base.sets>a.p.sets||r.slot==='BP-T';
-  if(a.short||a.over||a.tired||a.below){
-   x.reason=a.short?'次数不足或提前停止':a.over?'RPE 超出目标':a.tired?'恢复不足':'实做低于计划';
-   const lower=a.short||a.high>=a.goal.high+1;
-   const last=a.actual.filter(s=>+s.kg>0).map(s=>+s.kg);
-   const anchor=last.length?Math.min(a.p.kg,...last):a.p.kg;
-   // Limit the automatic change relative to the upcoming prescription.
-   const reduction=Math.max(1,Math.ceil((base.kg-anchor)/step)+(lower?1:0));
-   x.change=-Math.min(Math.max(1,Math.floor(base.kg*.05/step)),reduction)*step;
-   if(base.kg<=anchor-step)x.change=0;
-   x.review=base.kg+x.change>anchor||lower||a.tired;
-  }else if(!a.complete)return keep(a.n<a.p.sets?'组数未录全':'RPE 未填全');
-  else if(a.easy&&!protectedWeek&&base.kg-a.p.kg<=step&&x.max>=base.kg+step){
-   const prior=w>0&&String(r.reps[w-1])===String(r.reps[w])?evidence(b,r,w-1):null;
-   if(prior&&(prior.over||prior.short||prior.pain||prior.tired))x.reason='前周有异常，维持进度';
-   else{x.change=step;x.reason=prior?.easy?'连续两周低于目标':'完成轻松，增加一档'}
-  }else x.reason=a.extra?'加组不计入进阶':protectedWeek?'保留训练节奏':a.easy?'保留计划增幅或上限':'达到目标区间';
-  if(x.change&&base.kg+x.change<=0)x.change=0;
-  if(x.change&&c.mode==='Reference 1RM %'&&anRound(base.kg+x.change,step)!==base.kg+x.change)x.change=0;
-  if(a.short||a.over||a.below||a.tired||protectedWeek)x.max=base.kg;
-  x.kg=+(base.kg+x.change).toFixed(2);
-  return x
- }
- // TTP is an observation within a continuous training run, never an e1RM extrapolation.
- function response(b,l,w){
-  const r=chartRow(b,l), points=[], signals=[];
-  const empty={lift:l,points,signals,label:'暂无主组',action:'hold',why:'未设置可比主组'};
-  if(!r)return empty;
-  const reps=String(r.reps[w]), chain=[b], seen=new Set([b.id]);
-  while(chain.length<6){
-   const q=chain[0],parent=db.blocks.find(a=>a.id===q.weeklyParent);
-   if(!parent||seen.has(parent.id)||!q.start||nextDate(parent)!==q.start)break;
-   seen.add(parent.id);chain.unshift(parent)
-  }
-  let span=0;
-  for(const block of chain){
-   const top=chartRow(block,l),rr=rows(block).filter(z=>z.lift===l);
-   for(const j of W){
-    if(block===b&&j>w)break;
-    const evidenceRows=rr.filter(z=>+z.sets[j]).map(z=>evidence(block,z,j));
-    const risk=evidenceRows.some(a=>a.pain);
-    const strain=evidenceRows.some(a=>a.short||a.tired||a.over||a.below);
-    const reset=!top||top.name!==r.name||top.slot!==r.slot||top.day!==r.day||
-     String(top.reps[j])!==reps||!+top.sets[j]||hierConfig(block,top).role!==hierConfig(b,r).role||
-     /pivot|deload|减量|恢复/i.test(block.phases?.[l]?.[j]||'');
-    if(reset){points.length=0;signals.length=0;span=0;continue}
-    span++;
-    signals.push({risk,strain});
-    const set=entry(block,j,top).sets[0];
-    if(!risk&&hasRpe(set)&&!set.extra&&+set.kg>0&&+set.reps===+reps&&!/跳过|Stop|技术调整/.test(set.adjust))
-     points.push({at:span,w:j,kg:+set.kg,rpe:+set.rpe,name:block.name})
-   }
-  }
-  const last=points.at(-1), comparable=points.filter(x=>Math.abs(x.rpe-last.rpe)<=.5);
-  const peak=comparable.reduce((best,q)=>!best||q.kg>best.kg||q.kg===best.kg&&q.rpe<best.rpe?q:best,null);
-  const after=comparable.filter(q=>q.at>peak.at);
-  const enough=comparable.length>=3&&last.at===span;
-  const past=enough&&after.length>=2&&after.slice(-2).every(q=>q.kg<peak.kg);
-  const up=enough&&last.kg===peak.kg&&last.kg>comparable[0].kg&&last.rpe<=comparable[0].rpe+.5;
-  const tired=signals.length>=2&&signals.slice(-2).every(a=>a.strain);
-  let label=past?'TTP 约 '+peak.at+' 周':!enough?'样本不足':up?'仍在上升':last.kg<peak.kg?'峰值待确认':'尚未见回落';
-  let action=up?'extend':'hold', why=up?'同次数重量上升，接续发展':!enough?'需至少 3 次可比实做，含本周':'维持模板，继续观察';
-  if(signals.at(-1)?.risk){action='review';why='疼痛或动作失控，暂停应用'}
-  else if(tired||past){action='pivot';why=tired?'连续两周出现疲劳、超标或未完成':'最高点后连续两次可比重量下降'}
-  else if(signals.at(-1)?.strain){action='hold';why='本周有压力信号，暂缓推进'}
-  return {lift:l,r,label,action,why,points:comparable,signals,span,peak,past}
- }
- const actions={extend:'延续推进',hold:'维持观察',pivot:'Pivot 恢复',review:'人工复核'};
- const lockNames={kg:'重量',sets:'组数',reps:'次数'};
- function volume(b,w,x,locks){
-  const {a,r,base}=x,t=(w+1)%4,c=hierConfig(b,r).weeks[t];
-  x.sets=base.sets;x.reps=base.reps;x.volume=[];
-  if(!base.sets||!a.p.sets||/Top/.test(x.role)||c.execution==='Preset Descending'||
-   w!==3&&b.sessionCues?.[key(t,r.id)]||a.pain||!a.goal||!a.n||!a.complete&&!a.short||
-   /pivot|deload|减量|恢复/i.test(b.phases?.[r.lift]?.[t]||''))return;
-  const range=repBounds(base.reps),prev=repBounds(a.p.reps);
-  if(!range||!prev||prev.low!==range.low||prev.high!==range.high)return;
-  const sets=a.actual,miss=sets.findIndex(s=>+s.reps<prev.low),first=sets[0],end=sets.at(-1);
-  const drift=a.complete&&+end.rpe- +first.rpe>=1.5&&+end.rpe>=a.goal.high;
-  const early=miss===0||hasRpe(first)&&+first.rpe>=a.goal.high+1;
-  const late=miss>0||drift||a.short&&!early||a.tired;
-  const prior=w?evidence(b,r,w-1):null;
-  const easy=a.easy&&prior?.easy&&String(r.reps[w-1])===String(a.p.reps)&&
-   !a.over&&!a.extra&&base.sets===a.p.sets&&(!base.kg||base.kg<=a.p.kg)&&x.kg===base.kg&&r.slot!=='BP-T';
-  // Preserve fixed low-rep exposures. Never stack load and volume increases.
-  if(!locks.sets&&late&&base.sets>1&&base.sets>=a.p.sets){
-   x.sets--;x.volume.push(drift?'末组 RPE 漂移，减 1 组':'恢复或完成度不足，减 1 组')
-  }
-  if(!locks.reps&&early&&range.low>3){
-   x.reps=String(range.low-1);x.volume.push('首组压力过高，每组减 1 次')
-  }
-  if(easy&&!early&&!late){
-   if(!locks.reps&&range.low<range.high&&sets.every(s=>+s.reps>=range.low+1)){
-    x.reps=(range.low+1===range.high?String(range.high):(range.low+1)+'–'+range.high);x.volume.push('连续轻松完成，提高次数下限')
-   }else if(!locks.sets&&base.sets<5&&base.sets>=2){
-    x.sets++;x.volume.push('连续两周有余量，加 1 组')
-   }else if(!locks.reps&&range.low===range.high&&range.low>=4&&range.low<12&&
-    (!base.kg||r.lift==='A'||base.kg<=b.refs[r.lift]*capFor({...r,reps:arr(range.low+1)},t)/100)){
-    x.reps=String(range.low+1);x.volume.push('连续两周有余量，每组加 1 次')
+ return r.name
+}
+function calcWork(index,from,future,max){
+ const m=P.modules[index],out=[],inc=+P.inc||2.5,round=v=>+(Math.round(v/inc)*inc).toFixed(3);
+ if(!m||!Number.isFinite(max)||max<=0)return out;
+ for(let w=from;w<=(future?3:from);w++){
+  const anchors=new Map();
+  for(const original of m.rows){
+   const r=rows.find(x=>x.id===original.id),ref=+P.refs[r.lift],c=r.hier?.weeks?.[w]||{};
+   if(!ref||r.lift==='A'||planName(r,w)!==planName(r,from))continue;
+   const a=anchors.get(c.anchor),linked=['Load Drop','Planned Top %','Actual Top %'].includes(c.mode);
+   const changed=state.edits?.[w]?.find(x=>x.id===r.id&&x.after!=null&&x.after!==x.before);
+   for(let i=0;i<+r.sets[w];i++){
+    const id=calcKey(r,w,i),old=planned(r,w,i),base=changed?+changed.after:K[key(w,r.id)]?.[i];
+    let v=null;
+    if(c.execution==='Preset Descending')v=base>0?round(base*max/ref):null;
+    else if(linked&&a>0)v=round(c.mode==='Load Drop'?a-Number(c.value):a*Number(c.value)/100);
+    else if(!changed&&c.mode==='Reference 1RM %'&&+r.p?.[w]>0)v=round(max*r.p[w]/100);
+    else if(base>0&&c.mode!=='RPE Only')v=round(base*max/ref);
+    const locked=recorded(r,w,i),actual=c.mode==='Actual Top %'||c.mode==='Load Drop'&&c.dropBase==='Actual';
+    const reason=locked?'已有记录':P.adaptiveLocks?.kg||state.locks?.kg?'重量已锁定':
+      +state.days[key(w,r.day)]?.pain>0?'有疼痛反馈':actual?'随实际主组联动':
+      !(v>0&&v<=1000)?'无可用参考重量':v===old?'不变':'';
+    if(!i)anchors.set(r.id,locked?(+state.logs[key(w,r.id)]?.sets?.[i]?.kg||old):reason?old:v);
+    out.push({r,w,i,id,old,v,reason})
    }
   }
  }
- function prescribe(b,r,j,v){
-  const c=hierConfig(b,r).weeks[j];
-  if(c.mode==='Reference 1RM %'){r.p[j]=+(v/b.refs[r.lift]*100).toFixed(5);r.kg[j]=null}
-  else r.kg[j]=v
+ return out
+}
+function compute(){
+ const kg=+$('calcKg').value,reps=+$('calcReps').value,rpe=+$('calcRpe').value;
+ const estimateNow=estimate(kg,reps,rpe),idx=+$('calcModule').value;
+ const list=estimateNow?calcWork(idx,week,$('calcRange').value==='future',estimateNow.max):[];
+ const changes=list.filter(x=>!x.reason);
+ $('calcMax').textContent=estimateNow?estimateNow.max.toFixed(1)+' kg':'— kg';
+ $('calcMath').textContent=estimateNow?kg+' kg ÷ '+estimateNow.pct+'% · RTS':'重量 0–1000 kg（不含 0） · 1–12 次 · RPE 5–10，每档 0.5';
+ const grouped=[];
+ for(const x of list){
+  const g=grouped.at(-1);
+  if(g&&g.r===x.r&&g.w===x.w&&g.old===x.old&&g.v===x.v&&g.reason===x.reason)g.count++;
+  else grouped.push({...x,count:1})
  }
- function progressBlock(b,draft,items,decisions,locks){
-  for(const d of decisions){
-   const l=d.lift;
-   if(d.action==='review')continue;
-   draft.phases[l]=arr('Development');
-   if(d.action==='pivot')draft.phases[l][0]='Pivot';
-   for(const x of items.filter(o=>o.r.lift===l)){
-    const r=draft.modules.flatMap(m=>m.rows).find(z=>z.id===x.r.id);
-    for(const j of W){
-     const cfg=hierConfig(draft,r).weeks[j],base=prescription(b,x.r,j),step=+b.inc;
-     if(!base.sets||cfg.execution==='Preset Descending')continue;
-     const fixed=base.kg&&['Legacy','Fixed Weight','Reference 1RM %'].includes(cfg.mode);
-     if(d.action==='pivot'&&j===0){
-      if(fixed&&!locks.kg&&!x.manual){
-       const lower=Math.max(step,anDown(base.kg*.925,step));
-       prescribe(draft,r,j,Math.min(lower,x.kg))
-      }
-      if(!locks.sets&&!/Top/.test(x.role))r.sets[j]=Math.min(+r.sets[j],Math.max(1,Math.round(base.sets*.65)));
-      r.r[j]='≤6';if(r.hier)cfg.cap=6;
-      x.reason='Pivot 首周，RPE ≤6';x.volume=[];x.can=false
-     }else if(d.action==='extend'&&!locks.kg&&fixed&&x.r.slot!=='BP-T'&&(j!==0||!x.volume.length)&&!x.manual&&x.kg>=x.base.kg&&x.a.complete&&!x.a.over&&!x.a.short){
-      const v=base.kg+step;
-      if(v<=ceiling(b,x.r,j,base.kg)){
-       prescribe(draft,r,j,v);
-       if(!j)x.reason='延续发展，加一档'
-      }
-     }
-    }
-   }
-  }
+ $('calcPreview').innerHTML=grouped.map(x=>{
+  const range=x.count===1?'第 '+(x.i+1)+' 组':'第 '+(x.i+1)+'–'+(x.i+x.count)+' 组';
+  const before=x.old==null?'自调节':x.old+' kg';
+  const cue=P.sessionCues?.[key(x.w,x.r.id)]?.text;
+  return '<div class="calcLine"><b>W'+(x.w+1)+' · '+E(planName(x.r,x.w))+'</b><small>'+range+' × '+E(x.r.reps[x.w])+' 次 · RPE '+E(x.r.r[x.w])+'</small><span>'+E(before)+' '+(x.reason?'· '+x.reason:'→ '+x.v+' kg')+'</span>'+(cue&&!x.i?'<small>'+E(cue)+'</small>':'')+'</div>'
+ }).join('')||'<p>填写有效数据后，将显示原重量和建议重量。高次数与低 RPE 的部分组合超出表格范围。</p>';
+ $('calcHint').textContent='步长 '+P.inc+' kg · '+changes.length+' 组待调整'+(estimateNow&&changes.some(x=>x.old&&Math.abs(x.v/x.old-1)>.1)?' · 变化超过 10%，请复核输入和训练状态':'');
+ $('applyCalc').disabled=!changes.length;
+ $('undoCalc').hidden=!state.weightUndo?.length;
+ return changes
+}
+function applyCalc(){
+ const changes=compute();
+ if(!changes.length)return;
+ const weights=state.weights??={};
+ state.weightUndo=changes.map(x=>[x.id,weights[x.id]??null]);
+ for(const x of changes)weights[x.id]=x.v;
+ save();render();$('calculator').close()
+}
+function undoCalc(){
+ if(!Array.isArray(state.weightUndo))return;
+ for(const [id,old] of state.weightUndo){
+  const split=id.lastIndexOf('#'),w=Number(id[1])-1,r=rows.find(r=>key(w,r.id)===id.slice(0,split));
+  if(!r||recorded(r,w,+id.slice(split+1)))continue;
+  if(old==null)delete state.weights[id];else state.weights[id]=old
  }
- function ttpPanel(p){
-  return `<section class="card"><div class="wk-head"><h2>TTP · 达峰时间</h2><span class="wk-sub">截至 W${p.w+1} · 主项分开评估</span></div>
-   <div class="wk-ttp">${p.decisions.map(d=>`<div><div class="wk-head"><strong>${names[d.lift]}</strong><b class="${['review','pivot'].includes(d.action)?'wk-risk':'wk-diff'}">${actions[d.action]}</b></div>
-    <h3>${d.label}</h3><small>${d.r?esc(d.r.day+' · '+d.r.name):'无匹配动作'}</small>
-    <div class="wk-trace">${d.points.slice(-6).map(q=>`<span title="${esc(q.name)} W${q.w+1}" class="${d.peak===q?'wk-best':''}">第${q.at}周<br><b>${fmt(q.kg)}</b><br>@${fmt(q.rpe)}</span>`).join('')||'等待可比记录'}</div>
-    <span>${d.why}</span>${d.action==='pivot'&&!p.renew?'<small style="display:block">建议先复核恢复，W4 接续时再决定是否安排恢复周。</small>':''}</div>`).join('')}</div>
-   <small>同一训练日、动作和次数，首组 RPE 与最近一次相差不超过 0.5。连续接续的 Block 合并计周，Pivot 后重计。最高点后至少两次可比表现下降才估算 TTP。压力信号可单独触发恢复建议。</small>
-   ${p.renew&&!p.block?rolloverPanel(p):''}</section>`
- }
- function rolloverPanel(p){
-  return '<details class="wk-history" open><summary>接续 Block · '+esc(p.start)+' 起四周</summary><p>延续项在上限内尝试加一档。Pivot 项首周下调负荷和回组，之后回到模板。沿用训练日与动作，单周指令不复制。</p>'+
-   p.decisions.filter(d=>d.r).map(d=>'<div class="wk-track"><b>'+names[d.lift]+'</b>'+W.map(j=>{
-    const r=rows(p.draft).find(z=>z.id===d.r.id),v=rx(p.draft,r,j);
-    return '<span>W'+(j+1)+'<br>'+weight(v.kg)+' kg<br>'+v.sets+' × '+esc(v.reps)+'</span>'
-   }).join('')+'</div>').join('')+'</details>'
- }
-
- function propose(b,w,overrides=new Map()){
-  const locks=b.adaptiveLocks||{},decisions=L.map(l=>response(b,l,w));
-  const t=(w+1)%4,renew=w===3, start=nextDate(b);
-  const items=rows(b).map(r=>assess(b,r,w)),main=items.filter(x=>x.r.lift!=='A'&&x.a.p.sets);
-  const pain=items.some(x=>x.a.p.sets&&x.a.pain), prior=b.weeklyHistory?.find(h=>h.from===w&&!h.undone);
-  const conflict=renew&&db.blocks.some(a=>a.weeklyParent===b.id||start&&a.start===start&&!locked(a));
-  const begun=!renew&&W.some(i=>i>=t&&started(b,i));
-  const active=main.some(x=>x.a.n||x.a.short);
-  const reviewOnly=items.some(x=>x.a.tired||x.a.short||x.a.pain||x.a.extra||x.a.over||x.a.below);
-  // A linked back-off may have its own cap or fatigue signal. Do not raise its anchor blindly.
-  for(const x of items){
-   const c=hierConfig(b,x.r).weeks[t],parent=items.find(z=>z.r.id===c.anchor);
-   if(!parent||!['Planned Top %','Actual Top %','Load Drop'].includes(c.mode))continue;
-   if(!x.a.complete||x.a.over||x.a.short||x.a.tired||x.a.below||w!==3&&b.sessionCues?.[key(t,x.r.id)]){
-    parent.max=parent.base.kg;
-    if(parent.change>0||w!==3&&b.sessionCues?.[key(t,x.r.id)]){
-     parent.kg=parent.base.kg;parent.change=0;parent.can=false;parent.reason='保留联动回组处方'
-    }
-   }
-  }
-  const block=locked(b)?'该周期已归档，仅供查看':prior?'该周建议已采纳':conflict?'已有接续周期或同日计划':begun?'目标周或后续周已有记录，已锁定':pain?'记录中有疼痛或技术风险，暂停应用，请先复核':!active?'填写主项实做后即可生成建议':renew&&!start?'请先在周期管理中设置起始日期':'';
-  if(block)for(const x of items){
-   x.kg=x.base.kg;x.change=0;x.can=false;
-   if(!x.a.pain)x.reason=prior?'已确认处方':begun?'已锁定':conflict?'已排期':pain||locked(b)?'保留原计划':x.reason
-  }
-  const draft=clone(b),rr=draft.modules.flatMap(m=>m.rows);
-  if(renew&&!block)delete draft.sessionCues;
-  for(const x of items){
-   const r=rr.find(r=>r.id===x.r.id),c=hierConfig(draft,r).weeks[t];
-   if(locks.kg){x.kg=x.base.kg;x.can=false;x.reason='重量已锁定'}
-   if(renew&&decisions.find(d=>d.lift===r.lift)?.action==='pivot')x.can=false;
-   x.suggest=x.kg;
-   if(coach()&&b.weeklyMode==="manual")x.can=false;
-   if(x.can&&overrides.has(r.id)){
-    const v=overrides.get(r.id);
-    if(!Number.isFinite(v)||v<=0||v>x.max||v<x.base.kg-Math.max(+b.inc,x.base.kg*.1)||v>x.base.kg+ +b.inc||Math.abs((v-x.base.kg)/b.inc-Math.round((v-x.base.kg)/b.inc))>1e-6)throw Error('请按计划步长调整重量');
-    x.kg=v;x.manual=true
-   }
-   if(!block)volume(b,w,x,locks);
-   else{x.sets=x.base.sets;x.reps=x.base.reps;x.volume=[]}
-   if((x.sets>x.base.sets||parseInt(x.reps)>parseInt(x.base.reps))&&
-       (x.kg>x.base.kg||decisions.some(d=>d.lift===r.lift&&d.action==='pivot'))){
-    x.sets=x.base.sets;x.reps=x.base.reps;x.volume=[]
-   }
-   if(x.kg!==x.base.kg)prescribe(draft,r,t,x.kg);
-   if(x.sets!==x.base.sets)r.sets[t]=x.sets;
-   if(String(x.reps)!==String(x.base.reps))r.reps[t]=x.reps
-  }
-  if(renew&&!block)progressBlock(b,draft,items,decisions,locks);
-  for(const x of items){
-   const r=rr.find(a=>a.id===x.r.id),v=prescription(draft,r,t);
-   x.kg=v.kg;x.sets=v.sets;x.reps=v.reps;x.rpe=v.r;
-   x.change=x.kg-x.base.kg;
-   x.volumeChanged=x.sets!==x.base.sets||String(x.reps)!==String(x.base.reps);
-   x.changed=!!x.change||x.volumeChanged||x.rpe!==x.base.r
-  }
-  const changed=items.filter(x=>x.changed&&x.base.sets);
-  const unsafeLink=changed.some(x=>x.change>0&&x.kg>ceiling(b,x.r,t,x.base.kg));
-  if(unsafeLink){
-   if(overrides.size)throw Error('联动回组会超过重量上限，已恢复建议');
-   return {b,w,t,renew,start,prior,decisions,items:items.map(x=>({...x,kg:x.base.kg,sets:x.base.sets,reps:x.base.reps,rpe:x.base.r,volume:[],changed:false,can:false,change:0,reason:'联动回组超限'})),block:'联动回组超出上限，请在周期管理中复核',draft:clone(b),changed:[],ready:main.filter(x=>x.a.complete).length,total:main.length,autoReady:false}
-  }
-  const ready=main.filter(x=>x.a.complete).length;
-  const autoReady=!changed.some(x=>x.volumeChanged&&!x.a.complete)&&!decisions.some(d=>d.action==='pivot')&&!reviewOnly&&!block&&!renew&&ready===main.length&&changed.length>0&&
-   !main.some(x=>x.review||x.manual||!x.a.goal||x.a.actual.some(s=>+s.kg<=0));
-  return {b,w,t,renew,start,items,draft,prior,block,changed,ready,total:main.length,autoReady,decisions}
- }
- function weight(v){return v==null?'—':fmt(v)}
- function original(b,r,w){
-  const h=b.weeklyHistory?.find(h=>h.target===w&&!h.undone&&!h.child);
-  return h?.changes?.find(x=>x.id===r.id)?.before??prescription(b,r,w).kg
- }
- function series(p,x,scenario){
-  const {b,w}=p,r=x.r,points=[],step=+b.inc;
-  const comparable=String(r.reps[w]);
-  const adopted=p.prior?.changes?.find(c=>c.id===r.id);
-  const delta=adopted?adopted.after-adopted.before:p.block?0:x.change;
-  for(let i=0;i<=w+8;i++){
-   const j=i%4, future=i>w, plan=original(b,r,j),cur=prescription(b,r,j);
-   const a=i<4?entry(b,j,r).sets[0]:null;
-   const actual=hasActual(a)&&!a.extra&&String(r.reps[j])===comparable&&+a.reps===parseInt(comparable)&&+a.kg>0?+a.kg:null;
-   const valid=cur.sets&&String(r.reps[j])===comparable&&cur.kg>0;
-   let kg=null;
-   if(valid&&future){
-    const fixed=i<4&&(started(b,j)||b.sessionCues?.[key(j,r.id)])||r.slot==='BP-T'||/pivot|deload|恢复|减量/i.test(b.phases?.[r.lift]?.[j]||'');
-    // Same-slot deviation carries forward. More distant weeks have a wider scenario spread.
-    const horizon=i-w, spread=horizon<=4?1:2;
-    let adjust=horizon===1?delta:delta+scenario*step*spread;
-    if((x.a.tired||x.a.short||x.a.over||x.a.below)&&adjust>0)adjust=0;
-    if(fixed||p.block&&!p.prior||!x.a.n)adjust=0;
-    if(p.prior&&i===w+1)adjust=0;
-    const base=i<4?cur.kg:plan;
-    kg=Math.max(Math.min(step,base),Math.min(ceiling(b,r,j,base),base+adjust));
-    if(i===w+1&&p.prior?.child)kg=adopted?.after??cur.kg;
-    if(i===w+1&&!p.block)kg=x.kg;
-    if(p.renew&&!p.block&&i<=w+4){
-     const row=rows(p.draft).find(z=>z.id===r.id);
-     kg=prescription(p.draft,row,j).kg
-    }
-    if(i===w+1&&String(x.reps)!==comparable)kg=null
-   }
-   points.push({i,plan:valid?plan:null,actual,kg,label:i<4?'W'+(i+1):'+'+(i-w)})
-  }
-  return points
- }
- function chart(p,x){
-  const pts=series(p,x,ui.scenario),values=pts.flatMap(q=>[q.plan,q.kg,q.actual]).filter(v=>v!=null);
-  if(!values.length)return '<p>此动作没有可比较的固定重量。</p>';
-  const tick=Math.max(+p.b.inc,Math.ceil((Math.max(...values)-Math.min(...values))/(4*p.b.inc))*p.b.inc);
-  const lo=Math.max(0,Math.floor(Math.min(...values)/tick)*tick-tick);
-  const lines=Math.ceil((Math.max(...values)-lo)/tick)+1;
-  const X=i=>100*(i+.5)/pts.length,Y=v=>100-100*(v-lo)/(tick*lines);
-  function draw(k,color,dash=''){
-   return pts.map((q,i)=>{
-    let v=q[k],prev=pts[i-1]?.[k];
-    if(v==null)return '';
-    if(k==='kg'&&i===p.w+1)prev=pts[i-1].actual??pts[i-1].plan;
-    return (prev==null?'':'<line x1="'+X(i-1)+'%" y1="'+Y(prev)+'%" x2="'+X(i)+'%" y2="'+Y(v)+'%" stroke="'+color+'" stroke-width="2.4" stroke-dasharray="'+dash+'"/>')+
-     '<circle cx="'+X(i)+'%" cy="'+Y(v)+'%" r="4" fill="'+(k==='plan'?'white':color)+'" stroke="'+color+'" stroke-width="2"><title>'+q.label+' · '+fmt(v)+' kg</title></circle>'
-   }).join('')
-  }
-  const grid=Array.from({length:lines+1},(_,i)=>'<div class="wk-guide" style="top:'+Y(lo+tick*i)+'%"><span>'+fmt(lo+tick*i)+'</span></div>').join('');
-  return `<div class="wk-key"><span>原计划</span><span>实做首组</span><span>建议与预测</span></div>
-  <div class="wk-scroll"><div class="wk-axis" style="min-width:${pts.length*61+60}px">
-  <div class="wk-plot"><div class="wk-zone" style="left:${100*(p.w+1)/pts.length}%;width:${100/pts.length}%"></div>${grid}
-  <svg width="100%" height="100%" role="img" aria-label="原计划、实做及预测重量曲线，单位公斤">${draw('plan','#a1adbf')}${draw('kg','#5b50e9','5 4')}${draw('actual','#098474')}</svg></div>
-  <div class="wk-values">${pts.map(q=>`<div class="${q.i===p.w+1?'wk-next':''}"><small>${q.i===p.w+1?'下周':q.label}</small><b style="color:${q.actual!=null?'#098474':q.kg!=null?'var(--accent)':'var(--muted)'}">${weight(q.actual??q.kg??q.plan)}</b><small>${dates(p.b,q.i,Number(x.r.day[1])-1)}</small></div>`).join('')}</div>
-  </div></div>`
- }
- function group(b,l){
-  const rr=rows(b).filter(r=>r.lift===l&&r.sets.some(n=>+n>0));
-  const chosen=chartRow(b,l)||rr[0];
-  return chosen?[chosen,...rr.filter(r=>r.id!==chosen.id)]:rr
- }
- function target(p){return p.renew?'下一周期 W1':'W'+(p.t+1)}
- function opener(b,w){
-  const rr=rows(b).filter(r=>r.lift!=='A'&&+r.sets[w]>0);
-  const p={renew:w===3,t:(w+1)%4,ready:rr.filter(r=>evidence(b,r,w).complete).length,total:rr.length};
-  return `<div class="wk-open"><div>${icon('weekly',21)}<b>智能周计划</b><span id="wkCount">W${w+1} 主项记录 ${p.ready}/${p.total} 项完整</span></div>
-  <button ${coach()?'data-view':'data-page'}="weekly" data-from-week="${w}">查看${target(p)}与预测</button></div>`
- }
- function reason(x){
-  const a=x.a;
-  return [x.manual?'手动调整':x.reason,...x.volume,a.extra?'加组 '+a.extra:'',a.n&&a.rated<a.n?'缺 RPE':'',a.tired?'恢复偏低':''].filter(Boolean).join(' · ')
- }
- function row(p,x,i){
-  const {r,a,base,can,change}=x,kg=p.prior?.child?p.prior.changes.find(c=>c.id===r.id)?.after??x.kg:x.kg;
-  const observed=a.actual.map(s=>fmt(s.kg)+' × '+fmt(s.reps)+(hasRpe(s)?' @'+fmt(s.rpe):'')).join(' / ');
-  const ctl=coach()&&!p.block&&can;
-  const prior=p.prior?.changes?.find(c=>c.id===r.id),diff=x.volumeChanged||prior?.toSets!=null&&(prior.oldSets!==prior.toSets||String(prior.oldReps)!==String(prior.toReps));
-  const beforeSets=prior?.oldSets??base.sets,beforeReps=prior?.oldReps??base.reps;
-  const btn=(move,sign,label,disabled)=>`<button data-wk="adjust" data-pos="${i}" data-step="${move}" aria-label="${esc(r.name)}${label}" ${disabled?'disabled':''}>${sign}</button>`;
-  return `<div class="wk-item">
-   <div><b>${esc(r.name)}</b><small>${esc({'Primary Top':'主组','Secondary Top':'次主组','Back-off Group':'回组',Accessory:'辅助项',Supplemental:'补充项'}[x.role]||x.role)} · ${a.n}/${a.p.sets} 组 · 目标 @${esc(a.p.r)}${observed?' · '+esc(observed):''}</small></div>
-   <div><span class="${diff?'wk-diff':''}">${esc(prior?.toSets??x.sets)} × ${esc(prior?.toReps??x.reps)} 次</span>${diff?'<small>原定 '+esc(beforeSets)+' × '+esc(beforeReps)+'</small>':''}<small>RPE ${esc(prior?.toRpe??x.rpe)} · 原定 ${weight(p.prior?.changes?.find(c=>c.id===r.id)?.before??base.kg)} kg</small></div>
-   <div class="wk-adjust">${ctl?btn(-1,'−','减重',kg<=p.b.inc||kg-p.b.inc<base.kg-Math.max(+p.b.inc,base.kg*.1)):''}<strong class="${change?'wk-diff':''}">${kg==null?'自调节':weight(kg)+' kg'}</strong>${ctl?btn(1,'+','加重',kg+ +p.b.inc>Math.min(x.max,base.kg+ +p.b.inc)):''}</div>
-   <div><span class="${a.pain||x.review?'wk-risk':''}">${esc(reason(x))}</span>${x.manual?'<button class="link" data-wk="restore" data-pos="'+i+'">恢复建议</button>':''}${p.b.sessionCues?.[key(p.t,r.id)]?.text&&!p.renew?'<small>'+esc(p.b.sessionCues[key(p.t,r.id)].text)+'</small>':''}</div>
-  </div>`
- }
- function locksPanel(p){
-  return '<div class="wk-locks"><span>锁定原计划</span>'+Object.entries(lockNames).map(([id,title])=>'<button data-wk="lock" data-param="'+id+'" aria-pressed="'+!!p.b.adaptiveLocks?.[id]+'" '+(locked(p.b)?'disabled':'')+'>'+title+' · '+(p.b.adaptiveLocks?.[id]?'锁定':'自适应')+'</button>').join('')+'</div>'
- }
- function context(){
-  const b=B(),w=ui.source??latest(b);
-  const stamp=JSON.stringify([coach()?roster.current:scope,b.id,w,b.weeklyMode,b.adaptiveLocks,b.modules,b.inc,b.refs,b.logs,b.days,b.weeklyHistory,b.start,b.sessionCues]);
-  if(ui.stamp!==stamp){ui.stamp=stamp;ui.overrides.clear();ui.confirm=false;ui.only=false}
-  return propose(b,w,ui.overrides)
- }
- function viewPage(){
-  const p=context(),{b,w,items}=p;
-  const lifts=L.filter(l=>group(b,l).length);
-  if(!lifts.includes(ui.lift))ui.lift=lifts[0]||'B';
-  const rr=group(b,ui.lift),r=rr.find(r=>r.id===ui.row)||rr[0],x=items.find(x=>x.r.id===r?.id);
-  const shown=items.filter(x=>x.base.sets&&(!ui.only||x.changed||p.prior?.changes.some(c=>c.id===x.r.id)));
-  const chartArea=!x?'<p>此周期没有主项。</p>':`<div class="wk-picks">${lifts.map(l=>{
-    const item=items.find(o=>o.r.id===(l===ui.lift?r:group(b,l)[0]).id);
-    const applied=p.prior?.child?p.prior.changes.find(c=>c.id===item.r.id):null,value=applied?.after??item.kg;
-    return `<button data-wk="lift" data-lift="${l}" aria-pressed="${l===ui.lift}"><span><i style="background:var(--${l})"></i>${names[l]}<small>${item.r.day}</small></span><strong>${weight(value)} <small>kg</small></strong><small>${esc(applied?.toSets??item.sets)} × ${esc(applied?.toReps??item.reps)} · RPE ${esc(applied?.toRpe??item.rpe)}</small></button>`
-   }).join('')}</div>
-   <div class="wk-head"><select id="wkRow" aria-label="选择可比动作">${selectOpts(rr.map(a=>[a.id,a.day+' · '+a.name]),r.id)}</select>
-   <div class="wk-switch">${['保守','基准','顺利'].map((s,i)=>`<button data-wk="scenario" data-index="${i-1}" aria-pressed="${ui.scenario===i-1}">${s}</button>`).join('')}</div></div>
-   ${chart(p,x)}
-   <small>仅比较同一动作的 ${esc(r.reps[w])} 次组。按四周模板循环推演。第 2–4 周情景浮动一档（${fmt(b.inc)} kg），第 5–8 周浮动两档，受恢复和重量上限约束。${!x.a.n?'暂无实做，暂按原计划展示。':p.block?'本次不再调整已排定重量。':'预测不写入计划。'}</small>`;
-  const status=p.block||(!p.changed.length?'维持原处方':p.changed.length+' 个动作有调整');
-  return `<div class="weekly"><div class="wk-head wk-title"><h1>智能周计划</h1><div class="wk-head"><span>反馈周</span><div class="wk-switch">${W.map(i=>`<button data-wk="source" data-index="${i}" aria-pressed="${w===i}">W${i+1}</button>`).join('')}</div></div></div>
-  <section class="card"><div class="wk-head"><h2>主项重量趋势</h2><span class="wk-sub">未来 8 周 · 下周${p.block?'计划':'建议'}重量</span></div>${chartArea}</section>
-  ${ttpPanel(p)}
-  <section class="card"><div class="wk-head"><h2>${target(p)} 训练安排</h2><span id="wkCount">W${w+1} 主项记录完整 ${p.ready}/${p.total} 项</span></div>
-  ${coach()?locksPanel(p):''}
-  <div class="wk-summary"><div><b>${status}</b><small>${p.renew?'按当前模板接续四周，首周从 '+(p.start||'待定日期')+' 开始，清空新周期的实做与单周指令。':'重量、组数和次数独立判断，主组结构保留。'}${!coach()?' 由教练确认后生效。':''}</small></div>
-  ${coach()?weeklyCoach.controls(p,ui):''}</div>
-  ${p.block&&!p.prior?'<small>下方为原定安排，未应用的建议不会更改训练执行页。</small>':''}
-  <div class="wk-head wk-filter"><span>重量单位 kg · 组数 × 次数</span><button data-wk="only" aria-pressed="${ui.only}">${ui.only?'显示全部':'只看变动'}</button></div>
-  ${days.map(day=>{
-   const group=shown.filter(x=>x.r.day===day.id);
-   if(!group.length)return '';
-   return '<h3>'+day.id+'　'+day.dow+'　'+dates(b,w+1,days.indexOf(day))+'</h3>'+group.map(x=>row(p,x,items.indexOf(x))).join('')
-  }).join('')||'<p>没有符合条件的变动。</p>'}
-  </section>
-  ${coach()?weeklyCoach.settings(p):''}
-  <details class="card"><summary>如何生成下周计划</summary><p>以原定下周为基准。按同一训练日、同一动作逐组比较，采用计划组最高 RPE。完成全部组且比目标下限低至少 1 时，最多多加一档。RPE 超标、提前停止、少做次数或恢复较差时，优先减重或保留原有降幅。加组不抵缺组。缺少数据时保留原计划，不推算每日 1RM。</p><p>首组次数不足或明显超标时可减少每组次数，末组吃力或恢复较差时可减少组数。连续两周轻松完成，优先提高次数下限或增加一组。每项最多调整一组、一次，不主动给主组加组。</p><p>疼痛或失控会暂停应用。目标次数变化、递减组与教练指令按原处方保留。按主组百分比或降重值安排的回组随主组联动。下周以后的情景只用于对比，无法保证实际表现。</p></details></div>`
- }
- function reset(w=null){ui.source=w;ui.row='';ui.scenario=0;ui.stamp=null;ui.overrides.clear()}
- document.addEventListener('change',e=>{if(e.target.id==='wkRow'){ui.row=e.target.value;render()}});
- document.addEventListener('click',e=>{
-  const d=e.target.closest('button')?.dataset;if(!d)return;
-  if(d.view==='weekly'||d.page==='weekly')reset(d.fromWeek!=null?+d.fromWeek:null);
-  if(!d.wk||!B())return;
-  e.stopImmediatePropagation();
-  try{
-   const p=context();
-   if(d.wk==='source')reset(+d.index);
-   else if(d.wk==='lift'){ui.lift=d.lift;ui.row=''}
-   else if(d.wk==='scenario')ui.scenario=+d.index;
-   else if(d.wk==='only')ui.only=!ui.only;
-   else if(coach()){
-    if(['adjust','restore'].includes(d.wk)){
-     const x=p.items[+d.pos];
-     if(!x.can||p.block)return;
-     const v=+(x.kg+(+d.step)*p.b.inc).toFixed(2);
-     if(d.wk==='restore'||v===x.suggest)ui.overrides.delete(x.r.id);
-     else ui.overrides.set(x.r.id,v);
-     ui.confirm=false
-    }else return weeklyCoach.action(p,d,ui)
-   }
-   render()
-  }catch(error){ui.overrides.clear();render();if(coach())toast(error.message)}
- },true);
- function refresh(){
-  const label=$('wkCount');
-  if(!label||!B())return;
-  const b=B(),w=db.week,rr=rows(b).filter(r=>r.lift!=='A'&&+r.sets[w]>0);
-  label.textContent='W'+(w+1)+' 主项记录 '+rr.filter(r=>evidence(b,r,w).complete).length+'/'+rr.length+' 项完整'
- }
- return {viewPage,opener,reset,context,propose,series,started,latest,target,refresh,response,ttpPanel}
-})();
-
- const scope='local',db={blocks:[],week:0,active:P.id},roster={current:P.liftboardOwner};
- const toast=msg=>window.alert(msg);
- function rebuild(){
-  const b=clone(P);b.logs=state.logs;b.days=state.days;
-  b.adaptiveLocks={...P.adaptiveLocks,...state.locks};
-  b.weeklyHistory=[];
-  for(const t of [1,2,3]){
-   const edits=state.edits?.[t];if(!Array.isArray(edits))continue;
-   for(const x of edits){
-    const r=b.modules.flatMap(m=>m.rows).find(o=>o.id===x.id);
-    if(!r||!Number.isInteger(x.toSets)||x.toSets<1||x.toSets>20||!repBounds(x.toReps)||parseInt(x.toReps)<1||parseInt(x.toReps)>50||+x.after<0||+x.after>1000||x.after!=null&&!Number.isFinite(x.after))throw Error('本机调整数据无效');
-    r.sets[t]=x.toSets;r.reps[t]=String(x.toReps);
-    if(x.before!==x.after&&x.after!=null){
-     if(r.hier?.weeks[t].mode==='Reference 1RM %')r.p[t]=+(x.after/b.refs[r.lift]*100).toFixed(5);
-     else r.kg[t]=x.after
-    }
-   }
-   b.weeklyHistory.push({from:t-1,target:t,changes:edits})
-  }
-  db.blocks=[b];db.week=week;
-  return b
- }
- function render(){
-  rebuild();$('smartView').innerHTML=weekly.viewPage()
- }
- function downloadNext(p){
-  const b=p.draft;
-  const next={id:'next-'+hash(P.id+p.start),start:p.start,name:'Block · '+p.start,weeklyParent:P.id,liftboardOwner:P.liftboardOwner,
-   status:'进行中',modules:b.modules,refs:b.refs,inc:b.inc,phases:b.phases,logs:{},days:{},review:{},note:'',reason:'基于 '+P.name+' W4 的接续草案',created:new Date().toISOString()};
-  for(const f of ['dayLabels','splitTop32','chartFocus','benchStyle','adaptiveLocks'])if(b[f]!=null)next[f]=b[f];
-  const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(next,null,2)],{type:'application/json'}));
-  a.href=u;a.download='LiftBoard-'+p.start+'-draft.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)
- }
- const weeklyCoach={
-  controls(p,u){
-   if(p.block)return '';
-   if(p.renew)return '<button class="primary" data-wk="next">导出接续 Block JSON</button>';
-   if(!p.changed.length)return '';
-   return u.confirm?'<button data-wk="cancel">取消</button><button class="primary" data-wk="apply">确认仅写入本机</button>':'<button class="primary" data-wk="confirm">应用至本机</button>'
-  },
-  settings(p){
-   const list=p.b.weeklyHistory;
-   return '<section class="card"><h2>本机调整</h2><p>仅影响当前浏览器。实做反馈仍按原计划导出，接续草案由教练导入。无网络同步。</p>'+
-    list.map(h=>'<div class="wk-head">W'+(h.target+1)+' · '+h.changes.length+' 项调整<button data-wk="undo" data-index="'+h.target+'" '+(W.some(j=>j>=h.target&&weekly.started(p.b,j))?'disabled':'')+'>撤销本机调整</button></div>').join('')+'</section>'
-  },
-  action(p,d,u){
-   if(d.wk==='lock'&&['kg','sets','reps'].includes(d.param)){
-    if(P.adaptiveLocks?.[d.param])return toast('教练已锁定此参数');
-    (state.locks??={})[d.param]=!p.b.adaptiveLocks?.[d.param];u.confirm=false;save()
-   }else if(d.wk==='next'&&!p.block&&p.renew)return downloadNext(p);
-   else if(d.wk==='confirm')u.confirm=true;
-   else if(d.wk==='cancel')u.confirm=false;
-   else if(d.wk==='apply'&&u.confirm&&!p.block&&!p.renew&&p.changed.length){
-    (state.edits??={})[p.t]=p.changed.map(x=>({id:x.r.id,before:x.base.kg,after:x.kg,oldSets:x.base.sets,oldReps:x.base.reps,toSets:x.sets,toReps:x.reps}));
-    save();refreshLocalTraining();u.confirm=false
-   }else if(d.wk==='undo'&&[1,2,3].includes(+d.index)&&!W.some(j=>j>=+d.index&&weekly.started(p.b,j))){
-    delete state.edits[d.index];save();refreshLocalTraining()
-   }
-   render()
-  }
- };
- function open(){
-  rebuild();weekly.reset(week);render();$('smartDialog').showModal();$('smartDialog').scrollTop=0
- }
- function load(w,r){const b=B(),rr=rows(b).find(q=>q.id===r.id);return rx(b,rr,w).kg}
- return {open,rebuild,load,render,proposal:()=>weekly.context()}
-})();
+ delete state.weightUndo;save();render();compute()
+}
+function openCalc(index){
+ const entries=P.modules.map((m,i)=>({i,r:m.rows.find(r=>P.refs[r.lift]&&r.lift!=='A'&&+r.sets[week])})).filter(x=>x.r);
+ $('calcModule').innerHTML=entries.map(({i,r})=>'<option value="'+i+'">W'+(week+1)+' · '+E(r.day)+' · '+E(planName(r,week))+'</option>').join('');
+ const target=entries.find(x=>x.i===index)||entries.find(x=>week===focusDay.w&&x.r.day==='D'+(focusDay.i+1))||entries[0];
+ $('calcModule').value=String(target?.i??-1);
+ $('calcRange').value='day';
+ for(const name of ['calcKg','calcReps','calcRpe'])$(name).value='';
+ compute();$('calculator').showModal();$('calculator').scrollTop=0
+}
+for(const field of ['calcKg','calcReps','calcRpe','calcModule','calcRange'])$(field).oninput=compute;
+$('calcModule').onchange=$('calcRange').onchange=compute;
+$('openCalc').onclick=()=>openCalc();
+$('closeCalc').onclick=$('cancelCalc').onclick=()=>$('calculator').close();
+$('applyCalc').onclick=applyCalc;
+$('undoCalc').onclick=undoCalc;
+// Preserve earlier offline set/rep changes when upgrading V5.1 or V5.2.
 function refreshLocalTraining(){
- const next=localWeekly.rebuild();rows.splice(0,rows.length,...next.modules.flatMap(m=>m.rows));render()
+ const next=structuredClone(P.modules).flatMap(m=>m.rows);
+ for(const w of [1,2,3])for(const x of state.edits?.[w]||[]){
+  const r=next.find(r=>r.id===x.id);
+  if(!r||!Number.isInteger(x.toSets)||x.toSets<1||x.toSets>20||!/^\d{1,3}(?:[–—-]\d{1,3})?$/.test(x.toReps)||x.after!=null&&!(+x.after>0&&+x.after<=1000))throw Error('本机调整数据无效');
+  r.sets[w]=x.toSets;r.reps[w]=String(x.toReps)
+ }
+ if(state.weights&&Object.values(state.weights).some(x=>!Number.isFinite(x)||x<=0||x>1000))throw Error('计算器重量无效');
+ rows.splice(0,rows.length,...next);render()
 }
-$('openSmart').onclick=()=>localWeekly.open();
-$('closeSmart').onclick=()=>$('smartDialog').close();
-
 if(state.edits)refreshLocalTraining();
 $('title').textContent=P.name;
 $('meta').textContent=P.start+' — '+date(3,3)+' · S '+P.refs.S+' / B '+P.refs.B+' / D '+P.refs.D+' kg';
